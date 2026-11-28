@@ -602,7 +602,7 @@
     },
     "5b55930ad4bc2fc98ab0d37fa53d7a59:middle": {
       "at": "2026-11-28T22:48:09.852727+00:00",
-      "status": "reserved"
+      "status": "saved"
     },
     "5b70654c977b6cc9a110ad8c04c57cac:early": {
       "at": "2026-10-26T15:12:26.107239+00:00",
@@ -1179,6 +1179,10 @@
     "b23cbb8c5378e792e7ac624fec34b7f5:early": {
       "at": "2026-11-28T16:54:17.345689+00:00",
       "status": "saved"
+    },
+    "b23cbb8c5378e792e7ac624fec34b7f5:middle": {
+      "at": "2026-11-28T22:48:20.272522+00:00",
+      "status": "reserved"
     },
     "b5934d2ce05af5dac632f1e8b7ce5fb6:early": {
       "at": "2026-11-07T14:05:35.754997+00:00",
@@ -7802,8 +7806,8 @@
     }
   },
   "last_quota": {
-    "remaining": 327,
-    "used": 173
+    "remaining": 326,
+    "used": 174
   },
   "paper_alert_keys": [
     "[\"5b5466f836933f5fb3ed4b9f267cce75\",\"draftkings\",8482109,2.5,\"Under\",1.65,\"f52f4d8817de4bd411b1b9867b2f3e1fe5b9e87ddc024022de47bb87c3018902\"]",
@@ -14341,7 +14345,10 @@
     "[\"13c3edd2c9dc19cce0a916e9db43cc44\",\"bovada\",8482089,1.5,\"Under\",2.0,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
     "[\"13c3edd2c9dc19cce0a916e9db43cc44\",\"bovada\",8481598,1.5,\"Under\",2.1,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
     "[\"13c3edd2c9dc19cce0a916e9db43cc44\",\"bovada\",8479400,1.5,\"Under\",2.15,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
-    "[\"13c3edd2c9dc19cce0a916e9db43cc44\",\"bovada\",8484186,2.5,\"Under\",1.91,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]"
+    "[\"13c3edd2c9dc19cce0a916e9db43cc44\",\"bovada\",8484186,2.5,\"Under\",1.91,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5b55930ad4bc2fc98ab0d37fa53d7a59\",\"betonlineag\",8484471,1.5,\"Under\",2.17,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5b55930ad4bc2fc98ab0d37fa53d7a59\",\"fanduel\",8474600,2.5,\"Over\",2.16,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5b55930ad4bc2fc98ab0d37fa53d7a59\",\"betmgm\",8475279,1.5,\"Under\",1.67,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]"
   ],
   "planned_omissions": {
     "11f3c6f0f406c5ffb575dbcd671cf964:early": {
