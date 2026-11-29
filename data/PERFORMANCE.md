@@ -1,17 +1,17 @@
 # Prospective paper performance
 
-Updated: 2026-11-29T03:45:15.263171+00:00
+Updated: 2026-11-29T13:24:40.008521+00:00
 
 Fixed policy: middle window; at most one paper decision per player and game. Results are split by model version.
 
-Archive: 408 snapshots / 53453 quotes.
+Archive: 410 snapshots / 53619 quotes.
 Eligible middle-window player games: 2430.
 
 ## Model 09e8fd06ccd0
 
-Settled forecasts: 1802. Brier: 0.2503371188435653.
-Paper decisions: 852; resolved: 829; unresolved: 23.
-Hypothetical profit units: -55.530; ROI: -0.06698431845597105.
+Settled forecasts: 1831. Brier: 0.25024291273635824.
+Paper decisions: 852; resolved: 844; unresolved: 8.
+Hypothetical profit units: -51.750; ROI: -0.06131516587677726.
 
 ## Model f52f4d8817de
 

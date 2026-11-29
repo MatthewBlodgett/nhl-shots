@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-11-29T03:44:58.722682+00:00
+Updated: 2026-11-29T13:24:13.590823+00:00
 
-Today's archive: **8 snapshots / 1088 quotes**.
+Today's archive: **2 snapshots / 166 quotes**.
 
-Quotes with usable model history: 1014. Blocked by history or team-change rules: 74.
+Quotes with usable model history: 142. Blocked by history or team-change rules: 24.
 
-API billing-cycle usage: 176 credits; 324 remaining.
+API billing-cycle usage: 178 credits; 322 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Nicolas Roy | bovada | Under 1.5 | 2.050 | 66.3% | 35.9% |
-| Nicolas Roy | draftkings | Under 1.5 | 2.000 | 66.3% | 32.6% |
-| Nicolas Roy | betonlineag | Under 1.5 | 1.960 | 66.3% | 29.9% |
-| Troy Terry | betonlineag | Over 1.5 | 1.870 | 67.9% | 27.1% |
-| Troy Terry | betmgm | Over 1.5 | 1.870 | 67.9% | 27.1% |
-| Trevor Moore | betmgm | Over 1.5 | 1.830 | 69.4% | 26.9% |
-| Nicolas Roy | betmgm | Under 1.5 | 1.910 | 66.3% | 26.6% |
-| Troy Terry | fanduel | Over 1.5 | 1.850 | 67.9% | 25.7% |
-| Troy Terry | draftkings | Over 1.5 | 1.830 | 67.9% | 24.3% |
-| Troy Terry | bovada | Over 1.5 | 1.830 | 67.9% | 24.3% |
-| Trevor Moore | betonlineag | Over 1.5 | 1.770 | 69.4% | 22.8% |
-| Kasperi Kapanen | betmgm | Under 1.5 | 2.100 | 57.5% | 20.8% |
-| Trevor Moore | draftkings | Over 1.5 | 1.740 | 69.4% | 20.7% |
-| Trevor Moore | bovada | Over 1.5 | 1.740 | 69.4% | 20.7% |
-| Jake Neighbours | bovada | Under 1.5 | 2.000 | 60.2% | 20.4% |
-| Kasperi Kapanen | draftkings | Under 1.5 | 2.050 | 57.5% | 17.9% |
-| Berkly Catton | draftkings | Under 1.5 | 1.910 | 61.6% | 17.7% |
-| Berkly Catton | bovada | Under 1.5 | 1.910 | 61.6% | 17.7% |
-| Jake Neighbours | draftkings | Under 1.5 | 1.950 | 60.2% | 17.4% |
-| Kasperi Kapanen | betonlineag | Under 1.5 | 2.040 | 57.5% | 17.3% |
+| Teuvo Teravainen | betmgm | Under 1.5 | 1.740 | 75.9% | 32.0% |
+| JJ Peterka | betmgm | Under 2.5 | 1.830 | 69.2% | 26.7% |
+| Morgan Geekie | betmgm | Under 2.5 | 1.740 | 71.1% | 23.8% |
+| Maxim Shabanov | draftkings | Under 1.5 | 2.000 | 61.6% | 23.3% |
+| JJ Peterka | betonlineag | Under 2.5 | 1.740 | 69.2% | 20.4% |
+| Pavel Zacha | fanduel | Under 1.5 | 2.540 | 47.2% | 19.9% |
+| Maxim Shabanov | betonlineag | Under 1.5 | 1.940 | 61.6% | 19.6% |
+| Morgan Geekie | draftkings | Under 2.5 | 1.670 | 71.1% | 18.8% |
+| Morgan Geekie | betonlineag | Under 2.5 | 1.670 | 71.1% | 18.8% |
+| Sam Rinzel | betmgm | Under 1.5 | 2.250 | 52.8% | 18.8% |
+| JJ Peterka | draftkings | Under 2.5 | 1.710 | 69.2% | 18.4% |
+| Casey Mittelstadt | draftkings | Under 1.5 | 1.770 | 66.7% | 18.1% |
+| JJ Peterka | fanduel | Under 2.5 | 1.690 | 69.2% | 17.0% |
+| Morgan Geekie | fanduel | Under 2.5 | 1.640 | 71.1% | 16.7% |
+| Sam Rinzel | betonlineag | Under 1.5 | 2.210 | 52.8% | 16.7% |
+| Casey Mittelstadt | betmgm | Under 1.5 | 1.740 | 66.7% | 16.1% |
+| Sam Rinzel | draftkings | Under 1.5 | 2.200 | 52.8% | 16.1% |
+| Pavel Zacha | draftkings | Under 2.5 | 1.570 | 72.8% | 14.3% |
+| Casey Mittelstadt | betonlineag | Under 1.5 | 1.710 | 66.7% | 14.1% |
+| Pavel Zacha | betonlineag | Under 2.5 | 1.550 | 72.8% | 12.8% |
 
 These are archived observations, not a statement that the price remains available.
