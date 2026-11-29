@@ -1,20 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-11-28T22:48:51.778427+00:00",
-  "last_success_at": "2026-11-28T22:48:51.778427+00:00",
+  "last_attempt_at": "2026-11-29T03:45:18.320591+00:00",
+  "last_success_at": "2026-11-29T03:45:18.320591+00:00",
   "consecutive_failures": 0,
   "quota": {
     "used": 176,
     "remaining": 324
   },
   "recent_runs": [
-    {
-      "at": "2026-10-13T21:52:07.581205+00:00",
-      "success": true,
-      "requests": 5,
-      "snapshots": 5,
-      "errors": []
-    },
     {
       "at": "2026-10-14T01:13:36.430504+00:00",
       "success": true,
@@ -1407,22 +1400,28 @@
       "requests": 4,
       "snapshots": 4,
       "errors": []
+    },
+    {
+      "at": "2026-11-29T03:45:18.320591+00:00",
+      "success": true,
+      "requests": 0,
+      "snapshots": 0,
+      "errors": []
     }
   ],
   "recent_blocked_quote_counts": {
-    "eligible": 9371,
-    "insufficient_prior_season_history": 591,
+    "eligible": 8843,
+    "insufficient_prior_season_history": 551,
     "team_change_review_required": 24,
-    "nhl_game_unmatched": 112,
-    "outside_studied_lines": 50,
+    "outside_studied_lines": 48,
     "player_unmatched_or_ambiguous": 50,
     "stale_or_future_quote": 18
   },
-  "observed_games_last_14_days": 56,
-  "missing_elapsed_windows_on_observed_games": 75,
+  "observed_games_last_14_days": 51,
+  "missing_elapsed_windows_on_observed_games": 72,
   "unsettled_games_more_than_6_hours_after_start": 2,
   "quota_paused": false,
-  "discovered_games_last_14_days": 114,
+  "discovered_games_last_14_days": 102,
   "selected_games_without_snapshots": 2,
   "sampling_policies": {
     "2026-10-03": "hash_five_v2",
