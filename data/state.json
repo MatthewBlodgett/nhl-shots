@@ -184,6 +184,10 @@
       "at": "2026-11-24T18:20:34.635440+00:00",
       "status": "saved"
     },
+    "181ab785c9c2ca31d695c5e51238f74e:early": {
+      "at": "2026-11-29T13:24:13.711521+00:00",
+      "status": "reserved"
+    },
     "18d63193c9a696acd715bc27d9fb65f6:early": {
       "at": "2026-11-10T17:51:12.550553+00:00",
       "status": "saved"
@@ -1704,7 +1708,8 @@
     "2026-11-24": "hash_five_v2",
     "2026-11-25": "hash_five_v2",
     "2026-11-27": "hash_five_v2",
-    "2026-11-28": "hash_five_v2"
+    "2026-11-28": "hash_five_v2",
+    "2026-11-29": "hash_five_v2"
   },
   "days": {
     "2026-10-02": [
@@ -2051,6 +2056,10 @@
       "5b55930ad4bc2fc98ab0d37fa53d7a59",
       "b23cbb8c5378e792e7ac624fec34b7f5",
       "b593db6702ca42144f478008ba894214"
+    ],
+    "2026-11-29": [
+      "181ab785c9c2ca31d695c5e51238f74e",
+      "2e9a7d84e410bdc748e3ae873274abe8"
     ]
   },
   "event_census": {
@@ -2628,6 +2637,20 @@
       "sampling_policy": "hash_five_v2",
       "selected": false
     },
+    "181ab785c9c2ca31d695c5e51238f74e": {
+      "event": {
+        "away_team": "Vancouver Canucks",
+        "commence_time": "2026-11-29T22:00:00Z",
+        "home_team": "Boston Bruins",
+        "id": "181ab785c9c2ca31d695c5e51238f74e",
+        "sport_key": "icehockey_nhl",
+        "sport_title": "NHL"
+      },
+      "first_seen_at": "2026-11-29T13:24:13.590823+00:00",
+      "last_seen_at": "2026-11-29T13:24:13.590823+00:00",
+      "sampling_policy": "hash_five_v2",
+      "selected": true
+    },
     "1837f2fc2df35820948cc5b686a6b12a": {
       "event": {
         "away_team": "Montr\u00e9al Canadiens",
@@ -3031,6 +3054,20 @@
       },
       "first_seen_at": "2026-11-12T08:20:06.187280+00:00",
       "last_seen_at": "2026-11-13T03:25:14.663111+00:00",
+      "sampling_policy": "hash_five_v2",
+      "selected": true
+    },
+    "2e9a7d84e410bdc748e3ae873274abe8": {
+      "event": {
+        "away_team": "Minnesota Wild",
+        "commence_time": "2026-11-29T19:10:00Z",
+        "home_team": "Chicago Blackhawks",
+        "id": "2e9a7d84e410bdc748e3ae873274abe8",
+        "sport_key": "icehockey_nhl",
+        "sport_title": "NHL"
+      },
+      "first_seen_at": "2026-11-29T13:24:13.590823+00:00",
+      "last_seen_at": "2026-11-29T13:24:13.590823+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
