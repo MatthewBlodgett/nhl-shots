@@ -1,10 +1,10 @@
 # Prospective paper performance
 
-Updated: 2026-11-30T02:58:01.098276+00:00
+Updated: 2026-11-30T13:41:10.211032+00:00
 
 Fixed policy: middle window; at most one paper decision per player and game. Results are split by model version.
 
-Archive: 411 snapshots / 53755 quotes.
+Archive: 415 snapshots / 54243 quotes.
 Eligible middle-window player games: 2430.
 
 ## Model 09e8fd06ccd0
