@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-01T04:15:51.572645+00:00
+Updated: 2026-12-01T23:12:33.756521+00:00
 
-Today's archive: **4 snapshots / 488 quotes**.
+Today's archive: **5 snapshots / 622 quotes**.
 
-Quotes with usable model history: 456. Blocked by history or team-change rules: 32.
+Quotes with usable model history: 578. Blocked by history or team-change rules: 44.
 
-API billing-cycle usage: 0 credits; 500 remaining.
+API billing-cycle usage: 5 credits; 495 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Gabriel Vilardi | betmgm | Under 1.5 | 2.650 | 46.6% | 23.4% |
-| Tye Kartye | bovada | Under 1.5 | 2.250 | 54.8% | 23.2% |
-| Teuvo Teravainen | betmgm | Under 1.5 | 1.620 | 75.0% | 21.5% |
-| Tye Kartye | draftkings | Under 1.5 | 2.200 | 54.8% | 20.5% |
-| Darren Raddysh | betmgm | Over 2.5 | 2.150 | 56.0% | 20.3% |
-| Ryan Donato | betmgm | Under 1.5 | 1.870 | 64.3% | 20.3% |
-| Denver Barkey | betmgm | Under 1.5 | 1.610 | 74.6% | 20.2% |
-| Darren Raddysh | draftkings | Over 2.5 | 2.100 | 56.0% | 17.5% |
-| Darren Raddysh | betonlineag | Over 2.5 | 2.090 | 56.0% | 17.0% |
-| Gabriel Vilardi | draftkings | Under 2.5 | 1.610 | 72.2% | 16.2% |
-| Christian Dvorak | fanduel | Under 1.5 | 2.140 | 54.1% | 15.8% |
-| Nick Paul | draftkings | Under 1.5 | 1.740 | 66.4% | 15.6% |
-| Tye Kartye | betonlineag | Under 1.5 | 2.100 | 54.8% | 15.0% |
-| Gabriel Vilardi | fanduel | Under 2.5 | 1.590 | 72.2% | 14.8% |
-| Gabriel Vilardi | betonlineag | Under 2.5 | 1.590 | 72.2% | 14.8% |
-| Darren Raddysh | fanduel | Over 2.5 | 2.040 | 56.0% | 14.2% |
-| Seth Jarvis | fanduel | Over 2.5 | 2.260 | 50.3% | 13.7% |
-| Christian Dvorak | betmgm | Under 1.5 | 2.100 | 54.1% | 13.7% |
-| Nick Paul | betonlineag | Under 1.5 | 1.710 | 66.4% | 13.6% |
-| Christian Dvorak | betonlineag | Under 1.5 | 2.090 | 54.1% | 13.1% |
+| Trevor Moore | betonlineag | Over 1.5 | 1.880 | 69.1% | 30.0% |
+| Trevor Moore | draftkings | Over 1.5 | 1.870 | 69.1% | 29.3% |
+| Macklin Celebrini | fanduel | Over 3.5 | 2.360 | 52.4% | 23.8% |
+| Troy Terry | draftkings | Over 1.5 | 1.740 | 69.0% | 20.1% |
+| Troy Terry | betonlineag | Over 1.5 | 1.740 | 69.0% | 20.1% |
+| Troy Terry | betmgm | Over 1.5 | 1.740 | 69.0% | 20.1% |
+| Troy Terry | bovada | Over 1.5 | 1.740 | 69.0% | 20.1% |
+| Will Smith | draftkings | Over 1.5 | 1.800 | 65.7% | 18.3% |
+| Macklin Celebrini | draftkings | Over 3.5 | 2.250 | 52.4% | 18.0% |
+| Macklin Celebrini | betonlineag | Over 3.5 | 2.220 | 52.4% | 16.4% |
+| Will Smith | bovada | Over 1.5 | 1.770 | 65.7% | 16.3% |
+| Jackson LaCombe | draftkings | Under 1.5 | 1.770 | 65.5% | 15.9% |
+| Jackson LaCombe | bovada | Under 1.5 | 1.770 | 65.5% | 15.9% |
+| Macklin Celebrini | bovada | Over 3.5 | 2.200 | 52.4% | 15.4% |
+| Jack Quinn | bovada | Over 2.5 | 2.100 | 54.7% | 15.0% |
+| Jackson LaCombe | betmgm | Under 1.5 | 1.740 | 65.5% | 13.9% |
+| Adrian Kempe | betmgm | Over 2.5 | 2.050 | 55.3% | 13.4% |
+| Jack Quinn | draftkings | Over 2.5 | 2.050 | 54.7% | 12.2% |
+| Connor Murphy | betmgm | Under 1.5 | 1.500 | 74.6% | 11.8% |
+| Mikko Rantanen | fanduel | Under 1.5 | 2.480 | 45.0% | 11.5% |
 
 These are archived observations, not a statement that the price remains available.
