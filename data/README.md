@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-02T18:16:40.092281+00:00
+Updated: 2026-12-03T19:59:13.224390+00:00
 
-Today's archive: **3 snapshots / 366 quotes**.
+Today's archive: **4 snapshots / 614 quotes**.
 
-Quotes with usable model history: 352. Blocked by history or team-change rules: 14.
+Quotes with usable model history: 572. Blocked by history or team-change rules: 42.
 
-API billing-cycle usage: 8 credits; 492 remaining.
+API billing-cycle usage: 12 credits; 488 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Dylan Guenther | betonlineag | Under 2.5 | 2.330 | 52.3% | 21.8% |
-| Dylan Guenther | draftkings | Under 3.5 | 1.670 | 72.7% | 21.4% |
-| Gage Goncalves | draftkings | Under 1.5 | 1.770 | 68.1% | 20.5% |
-| Gage Goncalves | betonlineag | Under 1.5 | 1.770 | 68.1% | 20.5% |
-| Vincent Trocheck | bovada | Under 2.5 | 1.670 | 72.1% | 20.4% |
-| Jake Neighbours | bovada | Under 1.5 | 2.000 | 59.7% | 19.5% |
-| Neal Pionk | bovada | Over 1.5 | 2.150 | 55.4% | 19.1% |
-| Dylan Guenther | betmgm | Under 2.5 | 2.250 | 52.3% | 17.7% |
-| Dylan Guenther | bovada | Under 2.5 | 2.250 | 52.3% | 17.7% |
-| John Carlson | draftkings | Over 1.5 | 1.740 | 67.1% | 16.7% |
-| John Carlson | betonlineag | Over 1.5 | 1.740 | 67.1% | 16.7% |
-| Jake Neighbours | betmgm | Under 1.5 | 1.950 | 59.7% | 16.5% |
-| Juraj Slafkovsky | betmgm | Over 2.5 | 2.800 | 41.3% | 15.6% |
-| Kyle Connor | betmgm | Over 3.5 | 2.150 | 53.3% | 14.6% |
-| Neal Pionk | fanduel | Over 1.5 | 2.060 | 55.4% | 14.1% |
-| Jake Neighbours | draftkings | Under 1.5 | 1.910 | 59.7% | 14.1% |
-| Vincent Trocheck | betonlineag | Under 2.5 | 1.580 | 72.1% | 13.9% |
-| Vincent Trocheck | draftkings | Under 2.5 | 1.570 | 72.1% | 13.2% |
-| Connor McMichael | bovada | Under 1.5 | 1.910 | 58.9% | 12.4% |
-| Kyle Connor | draftkings | Over 3.5 | 2.100 | 53.3% | 11.9% |
+| Trevor Moore | betmgm | Over 1.5 | 1.910 | 68.4% | 30.7% |
+| Trevor Moore | betonlineag | Over 1.5 | 1.810 | 68.4% | 23.9% |
+| Trevor Moore | draftkings | Over 1.5 | 1.800 | 68.4% | 23.2% |
+| Trevor Moore | fanduel | Over 1.5 | 1.780 | 68.4% | 21.8% |
+| Brock Faber | betmgm | Over 1.5 | 2.100 | 56.9% | 19.5% |
+| Shea Theodore | betmgm | Under 1.5 | 2.050 | 58.0% | 19.0% |
+| Nicolas Roy | betmgm | Under 1.5 | 1.800 | 65.8% | 18.4% |
+| Darren Raddysh | betonlineag | Over 2.5 | 2.120 | 55.6% | 17.8% |
+| Darren Raddysh | draftkings | Over 2.5 | 2.100 | 55.6% | 16.7% |
+| Darren Raddysh | betmgm | Over 2.5 | 2.100 | 55.6% | 16.7% |
+| Nicolas Roy | bovada | Under 1.5 | 1.770 | 65.8% | 16.5% |
+| Darren Raddysh | fanduel | Over 2.5 | 2.080 | 55.6% | 15.5% |
+| Jack Roslovic | betonlineag | Over 1.5 | 1.770 | 64.7% | 14.6% |
+| Jack Roslovic | fanduel | Over 1.5 | 1.770 | 64.7% | 14.6% |
+| Jack Roslovic | bovada | Over 1.5 | 1.770 | 64.7% | 14.6% |
+| Nicolas Roy | betonlineag | Under 1.5 | 1.740 | 65.8% | 14.5% |
+| Brad Marchand | betmgm | Over 1.5 | 1.610 | 70.7% | 13.8% |
+| Shea Theodore | betonlineag | Under 1.5 | 1.960 | 58.0% | 13.8% |
+| Marco Kasper | bovada | Over 1.5 | 2.050 | 55.5% | 13.7% |
+| William Nylander | fanduel | Over 2.5 | 2.480 | 45.8% | 13.5% |
 
 These are archived observations, not a statement that the price remains available.
