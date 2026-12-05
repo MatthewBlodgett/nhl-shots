@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-05T10:41:53.503688+00:00
+Updated: 2026-12-05T18:58:59.539334+00:00
 
-Today's archive: **2 snapshots / 146 quotes**.
+Today's archive: **5 snapshots / 584 quotes**.
 
-Quotes with usable model history: 132. Blocked by history or team-change rules: 14.
+Quotes with usable model history: 560. Blocked by history or team-change rules: 24.
 
-API billing-cycle usage: 20 credits; 480 remaining.
+API billing-cycle usage: 23 credits; 477 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Marco Kasper | draftkings | Over 1.5 | 2.100 | 55.6% | 16.7% |
-| Marco Kasper | betonlineag | Over 1.5 | 2.100 | 55.6% | 16.7% |
-| Lane Hutson | draftkings | Under 1.5 | 2.400 | 47.8% | 14.8% |
-| Anton Lundell | betonlineag | Over 1.5 | 1.820 | 62.7% | 14.2% |
-| Sam Bennett | draftkings | Over 2.5 | 2.400 | 47.0% | 12.9% |
-| Brad Marchand | betonlineag | Over 1.5 | 1.590 | 71.0% | 12.9% |
-| Brad Marchand | fanduel | Over 1.5 | 1.590 | 71.0% | 12.9% |
-| Brad Marchand | draftkings | Over 1.5 | 1.570 | 71.0% | 11.4% |
-| Cole Caufield | fanduel | Over 2.5 | 1.830 | 60.9% | 11.4% |
-| Sam Bennett | betonlineag | Over 2.5 | 2.360 | 47.0% | 11.0% |
-| Anton Lundell | draftkings | Over 1.5 | 1.770 | 62.7% | 11.0% |
-| Cole Caufield | betonlineag | Over 2.5 | 1.810 | 60.9% | 10.2% |
-| Sam Bennett | fanduel | Over 2.5 | 2.300 | 47.0% | 8.2% |
-| Morgan Geekie | fanduel | Under 1.5 | 2.420 | 44.7% | 8.2% |
-| Nick Suzuki | fanduel | Over 2.5 | 2.420 | 44.6% | 7.9% |
-| Juraj Slafkovsky | fanduel | Over 1.5 | 1.620 | 66.3% | 7.4% |
-| Emmitt Finnie | draftkings | Under 1.5 | 2.200 | 48.7% | 7.2% |
-| Lane Hutson | betonlineag | Under 1.5 | 2.240 | 47.8% | 7.1% |
-| Morgan Geekie | betonlineag | Under 1.5 | 2.390 | 44.7% | 6.9% |
-| Juraj Slafkovsky | betonlineag | Over 1.5 | 1.610 | 66.3% | 6.7% |
+| Darren Raddysh | betmgm | Over 2.5 | 2.450 | 56.0% | 37.2% |
+| Jack Roslovic | betonlineag | Over 1.5 | 2.070 | 63.6% | 31.7% |
+| Darren Raddysh | betonlineag | Over 2.5 | 2.340 | 56.0% | 31.0% |
+| Jack Roslovic | draftkings | Over 1.5 | 2.050 | 63.6% | 30.5% |
+| Jack Roslovic | betmgm | Over 1.5 | 2.000 | 63.6% | 27.3% |
+| Taylor Hall | bovada | Under 2.5 | 1.870 | 67.5% | 26.2% |
+| Jackson Blake | bovada | Under 2.5 | 2.150 | 57.3% | 23.3% |
+| Jack Roslovic | bovada | Over 1.5 | 1.910 | 63.6% | 21.5% |
+| Taylor Hall | draftkings | Under 2.5 | 1.800 | 67.5% | 21.4% |
+| Nils Lundkvist | betmgm | Under 1.5 | 1.570 | 77.3% | 21.4% |
+| Easton Cowan | betmgm | Over 1.5 | 2.550 | 47.6% | 21.3% |
+| Darren Raddysh | draftkings | Over 1.5 | 1.530 | 77.9% | 19.1% |
+| K'Andre Miller | betmgm | Over 1.5 | 2.550 | 46.6% | 18.9% |
+| William Nylander | draftkings | Over 1.5 | 1.670 | 70.7% | 18.1% |
+| Dougie Hamilton | bovada | Over 2.5 | 2.400 | 49.1% | 17.8% |
+| Darren Raddysh | bovada | Over 2.5 | 2.100 | 56.0% | 17.6% |
+| Taylor Hall | betmgm | Under 2.5 | 1.740 | 67.5% | 17.4% |
+| Miro Heiskanen | betmgm | Under 1.5 | 2.450 | 47.8% | 17.1% |
+| William Nylander | bovada | Over 1.5 | 1.650 | 70.7% | 16.7% |
+| William Nylander | betmgm | Over 1.5 | 1.650 | 70.7% | 16.7% |
 
 These are archived observations, not a statement that the price remains available.
