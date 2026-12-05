@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-05T02:05:23.697131+00:00
+Updated: 2026-12-05T10:41:53.503688+00:00
 
-Today's archive: **6 snapshots / 874 quotes**.
+Today's archive: **2 snapshots / 146 quotes**.
 
-Quotes with usable model history: 740. Blocked by history or team-change rules: 130.
+Quotes with usable model history: 132. Blocked by history or team-change rules: 14.
 
-API billing-cycle usage: 18 credits; 482 remaining.
+API billing-cycle usage: 20 credits; 480 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Jake Neighbours | bovada | Under 1.5 | 2.250 | 59.3% | 33.5% |
-| Jake Neighbours | draftkings | Under 1.5 | 2.200 | 59.3% | 30.5% |
-| Robert Thomas | bovada | Under 1.5 | 2.200 | 58.0% | 27.5% |
-| Jake Neighbours | fanduel | Under 1.5 | 2.140 | 59.3% | 27.0% |
-| Jake Neighbours | betonlineag | Under 1.5 | 2.130 | 59.3% | 26.4% |
-| Sam Rinzel | betmgm | Under 1.5 | 2.250 | 54.6% | 22.9% |
-| Sam Rinzel | fanduel | Under 1.5 | 2.220 | 54.6% | 21.3% |
-| Robert Thomas | fanduel | Under 1.5 | 2.080 | 58.0% | 20.6% |
-| Sam Rinzel | draftkings | Under 1.5 | 2.200 | 54.6% | 20.2% |
-| Sam Rinzel | betonlineag | Under 1.5 | 2.200 | 54.6% | 20.2% |
-| Sam Rinzel | bovada | Under 1.5 | 2.200 | 54.6% | 20.2% |
-| Kaapo Kakko | betmgm | Under 1.5 | 1.710 | 70.0% | 19.6% |
-| Kaapo Kakko | betonlineag | Under 1.5 | 1.700 | 70.0% | 18.9% |
-| Robert Thomas | betmgm | Under 1.5 | 2.050 | 58.0% | 18.8% |
-| Philip Broberg | bovada | Under 1.5 | 2.300 | 51.6% | 18.7% |
-| Jake Neighbours | betmgm | Under 1.5 | 2.000 | 59.3% | 18.7% |
-| Andrew Mangiapane | betmgm | Under 1.5 | 1.500 | 78.9% | 18.3% |
-| Robert Thomas | betonlineag | Under 1.5 | 2.040 | 58.0% | 18.2% |
-| Kaapo Kakko | bovada | Under 1.5 | 1.690 | 70.0% | 18.2% |
-| Jackson LaCombe | betmgm | Under 1.5 | 1.800 | 65.6% | 18.1% |
+| Marco Kasper | draftkings | Over 1.5 | 2.100 | 55.6% | 16.7% |
+| Marco Kasper | betonlineag | Over 1.5 | 2.100 | 55.6% | 16.7% |
+| Lane Hutson | draftkings | Under 1.5 | 2.400 | 47.8% | 14.8% |
+| Anton Lundell | betonlineag | Over 1.5 | 1.820 | 62.7% | 14.2% |
+| Sam Bennett | draftkings | Over 2.5 | 2.400 | 47.0% | 12.9% |
+| Brad Marchand | betonlineag | Over 1.5 | 1.590 | 71.0% | 12.9% |
+| Brad Marchand | fanduel | Over 1.5 | 1.590 | 71.0% | 12.9% |
+| Brad Marchand | draftkings | Over 1.5 | 1.570 | 71.0% | 11.4% |
+| Cole Caufield | fanduel | Over 2.5 | 1.830 | 60.9% | 11.4% |
+| Sam Bennett | betonlineag | Over 2.5 | 2.360 | 47.0% | 11.0% |
+| Anton Lundell | draftkings | Over 1.5 | 1.770 | 62.7% | 11.0% |
+| Cole Caufield | betonlineag | Over 2.5 | 1.810 | 60.9% | 10.2% |
+| Sam Bennett | fanduel | Over 2.5 | 2.300 | 47.0% | 8.2% |
+| Morgan Geekie | fanduel | Under 1.5 | 2.420 | 44.7% | 8.2% |
+| Nick Suzuki | fanduel | Over 2.5 | 2.420 | 44.6% | 7.9% |
+| Juraj Slafkovsky | fanduel | Over 1.5 | 1.620 | 66.3% | 7.4% |
+| Emmitt Finnie | draftkings | Under 1.5 | 2.200 | 48.7% | 7.2% |
+| Lane Hutson | betonlineag | Under 1.5 | 2.240 | 47.8% | 7.1% |
+| Morgan Geekie | betonlineag | Under 1.5 | 2.390 | 44.7% | 6.9% |
+| Juraj Slafkovsky | betonlineag | Over 1.5 | 1.610 | 66.3% | 6.7% |
 
 These are archived observations, not a statement that the price remains available.
