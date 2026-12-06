@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:59:43.843861+00:00",
+  "generated_at": "2026-12-06T00:59:02.208888+00:00",
   "policy": {
     "schema_version": 1,
     "stage": "middle",
@@ -10,28 +10,28 @@
     "confidence_interval": "1000 game-cluster resamples; minimum 20 settled games",
     "settlement": "official full-game SOG; unverified sportsbook participation and void rules"
   },
-  "snapshot_count": 438,
-  "quote_count": 57303,
+  "snapshot_count": 439,
+  "quote_count": 57431,
   "blocked_quote_counts": {
     "insufficient_current_season_history": 606,
     "team_change_review_required": 1514,
-    "eligible": 49954,
+    "eligible": 50074,
     "nhl_game_unmatched": 1324,
-    "insufficient_prior_season_history": 3259,
+    "insufficient_prior_season_history": 3267,
     "player_unmatched_or_ambiguous": 500,
     "outside_studied_lines": 128,
     "stale_or_future_quote": 18
   },
   "unique_observed_events": 252,
   "unique_observed_player_games": 4353,
-  "eligible_middle_player_games": 2546,
+  "eligible_middle_player_games": 2563,
   "versions": {
     "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1": {
-      "forecast_player_games": 1923,
-      "brier": 0.24962678457263407,
-      "matched_market_games": 1923,
-      "matched_model_brier": 0.24962678457263407,
-      "market_no_vig_brier": 0.24498352886365057,
+      "forecast_player_games": 1947,
+      "brier": 0.24945078408805618,
+      "matched_market_games": 1947,
+      "matched_model_brier": 0.24945078408805618,
+      "market_no_vig_brier": 0.24495949786741036,
       "calibration": [
         {
           "lower": 0.1,
@@ -45,52 +45,52 @@
         },
         {
           "lower": 0.2,
-          "count": 78,
-          "predicted": 0.2667996126200088,
-          "observed": 0.47435897435897434,
+          "count": 80,
+          "predicted": 0.26652528973153117,
+          "observed": 0.4625,
           "observed_wilson_95": [
-            0.36737081694801105,
-            0.5837542832455336
+            0.3574781238878701,
+            0.5709583563319731
           ]
         },
         {
           "lower": 0.3,
-          "count": 357,
-          "predicted": 0.35667726344296613,
-          "observed": 0.3949579831932773,
+          "count": 364,
+          "predicted": 0.3567099082730064,
+          "observed": 0.3983516483516483,
           "observed_wilson_95": [
-            0.34562494408114547,
-            0.44652762369374527
+            0.34937198476878684,
+            0.44945446661680954
           ]
         },
         {
           "lower": 0.4,
-          "count": 749,
-          "predicted": 0.4536559853870941,
-          "observed": 0.44058744993324434,
+          "count": 757,
+          "predicted": 0.45351651179220875,
+          "observed": 0.44121532364597094,
           "observed_wilson_95": [
-            0.40542542960540173,
-            0.47635581096366353
+            0.40622862045263897,
+            0.4767956516166064
           ]
         },
         {
           "lower": 0.5,
-          "count": 539,
-          "predicted": 0.5427841847960081,
-          "observed": 0.5064935064935064,
+          "count": 543,
+          "predicted": 0.5426708511244244,
+          "observed": 0.5101289134438306,
           "observed_wilson_95": [
-            0.46438911436435293,
-            0.5485059916849991
+            0.46815845415212015,
+            0.5519570601028305
           ]
         },
         {
           "lower": 0.6,
-          "count": 178,
-          "predicted": 0.6390836888045579,
-          "observed": 0.5730337078651685,
+          "count": 181,
+          "predicted": 0.6391380486204566,
+          "observed": 0.574585635359116,
           "observed_wilson_95": [
-            0.49957962830407576,
-            0.6434019556679086
+            0.5017432517562568,
+            0.6443277625608665
           ]
         },
         {
@@ -104,27 +104,27 @@
           ]
         }
       ],
-      "paper_decisions": 900,
-      "resolved": 885,
-      "unresolved": 15,
-      "hypothetical_profit_units": -46.7,
-      "hypothetical_roi": -0.05276836158192091,
+      "paper_decisions": 906,
+      "resolved": 892,
+      "unresolved": 14,
+      "hypothetical_profit_units": -45.02,
+      "hypothetical_roi": -0.050470852017937225,
       "maximum_game_settled_drawdown_units": 50.699999999999996,
       "roi_interval": {
-        "games": 124,
-        "lower": -0.12212154696132596,
-        "upper": 0.013548387096774193,
+        "games": 125,
+        "lower": -0.11783723522853957,
+        "upper": 0.0174971297359357,
         "status": "descriptive_interval_not_a_profitability_guarantee"
       },
       "incomplete_games_excluded_from_drawdown": 9,
       "sportsbook_supported_decisions": 0,
-      "sportsbook_unresolved_decisions": 900,
+      "sportsbook_unresolved_decisions": 906,
       "price_movement_pairs": 128,
       "mean_late_implied_probability_change": 0.002823880113752028,
       "matched_brier_difference_interval": {
-        "games": 124,
-        "lower": 0.0016295195450018506,
-        "upper": 0.007416301030885672,
+        "games": 125,
+        "lower": 0.0014597140274654524,
+        "upper": 0.007421012846814124,
         "status": "descriptive_paired_game_cluster_interval"
       }
     },
@@ -5023,6 +5023,168 @@
         "status": "unresolved",
         "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
       },
+      "late_decimal_odds": null,
+      "late_implied_probability_change": null
+    },
+    {
+      "book": "betmgm",
+      "book_updated_at": "2026-12-06T00:58:30Z",
+      "break_even_probability": 0.6369426751592356,
+      "decimal_odds": 1.57,
+      "event_id": "1b08f39f06abe1bee984e48e7724214d",
+      "expected_return": 0.07746620870815346,
+      "game_start": "2026-12-06T03:10:00Z",
+      "line": 1.5,
+      "market_no_vig_probability": 0.5943152454780362,
+      "model_fair_decimal_odds": 1.4571222626855076,
+      "model_probability": 0.6862842093682506,
+      "model_status": "ok",
+      "model_version": "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1",
+      "model_warning": "Unvalidated probability model; paper research only",
+      "paper_candidate": true,
+      "player": "Jamie Benn",
+      "player_id": 8473994,
+      "probability_edge": 0.04934153420901499,
+      "quote_age_seconds": 5.079696,
+      "side": "Under",
+      "collected_at": "2026-12-06T00:58:35.079696+00:00",
+      "actual_shots": null,
+      "result": "pending_or_unresolved",
+      "late_decimal_odds": null,
+      "late_implied_probability_change": null
+    },
+    {
+      "book": "betmgm",
+      "book_updated_at": "2026-12-06T00:58:30Z",
+      "break_even_probability": 0.6211180124223602,
+      "decimal_odds": 1.61,
+      "event_id": "1b08f39f06abe1bee984e48e7724214d",
+      "expected_return": 0.12732843777059477,
+      "game_start": "2026-12-06T03:10:00Z",
+      "line": 2.5,
+      "market_no_vig_probability": 0.582901554404145,
+      "model_fair_decimal_odds": 1.4281552261592345,
+      "model_probability": 0.7002039986152762,
+      "model_status": "ok",
+      "model_version": "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1",
+      "model_warning": "Unvalidated probability model; paper research only",
+      "paper_candidate": true,
+      "player": "Mikko Rantanen",
+      "player_id": 8478420,
+      "probability_edge": 0.07908598619291596,
+      "quote_age_seconds": 5.079696,
+      "side": "Under",
+      "collected_at": "2026-12-06T00:58:35.079696+00:00",
+      "actual_shots": null,
+      "result": "pending_or_unresolved",
+      "late_decimal_odds": null,
+      "late_implied_probability_change": null
+    },
+    {
+      "book": "betmgm",
+      "book_updated_at": "2026-12-06T00:58:30Z",
+      "break_even_probability": 0.4166666666666667,
+      "decimal_odds": 2.4,
+      "event_id": "1b08f39f06abe1bee984e48e7724214d",
+      "expected_return": 0.05357206561896266,
+      "game_start": "2026-12-06T03:10:00Z",
+      "line": 1.5,
+      "market_no_vig_probability": 0.3893129770992367,
+      "model_fair_decimal_odds": 2.2779647243115018,
+      "model_probability": 0.4389883606745678,
+      "model_status": "ok",
+      "model_version": "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1",
+      "model_warning": "Unvalidated probability model; paper research only",
+      "paper_candidate": true,
+      "player": "Roope Hintz",
+      "player_id": 8478449,
+      "probability_edge": 0.022321694007901127,
+      "quote_age_seconds": 5.079696,
+      "side": "Under",
+      "collected_at": "2026-12-06T00:58:35.079696+00:00",
+      "actual_shots": null,
+      "result": "pending_or_unresolved",
+      "late_decimal_odds": null,
+      "late_implied_probability_change": null
+    },
+    {
+      "book": "fanduel",
+      "book_updated_at": "2026-12-06T00:58:25Z",
+      "break_even_probability": 0.4385964912280702,
+      "decimal_odds": 2.28,
+      "event_id": "1b08f39f06abe1bee984e48e7724214d",
+      "expected_return": 0.08971883201532771,
+      "game_start": "2026-12-06T03:10:00Z",
+      "line": 1.5,
+      "market_no_vig_probability": 0.4123711340206186,
+      "model_fair_decimal_odds": 2.0922828283910304,
+      "model_probability": 0.47794685614707355,
+      "model_status": "ok",
+      "model_version": "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1",
+      "model_warning": "Unvalidated probability model; paper research only",
+      "paper_candidate": true,
+      "player": "Miro Heiskanen",
+      "player_id": 8480036,
+      "probability_edge": 0.039350364919003344,
+      "quote_age_seconds": 10.079696,
+      "side": "Under",
+      "collected_at": "2026-12-06T00:58:35.079696+00:00",
+      "actual_shots": null,
+      "result": "pending_or_unresolved",
+      "late_decimal_odds": null,
+      "late_implied_probability_change": null
+    },
+    {
+      "book": "betmgm",
+      "book_updated_at": "2026-12-06T00:58:30Z",
+      "break_even_probability": 0.6369426751592356,
+      "decimal_odds": 1.57,
+      "event_id": "1b08f39f06abe1bee984e48e7724214d",
+      "expected_return": 0.2139968913888317,
+      "game_start": "2026-12-06T03:10:00Z",
+      "line": 1.5,
+      "market_no_vig_probability": 0.5943152454780362,
+      "model_fair_decimal_odds": 1.2932487810606297,
+      "model_probability": 0.7732464276361984,
+      "model_status": "ok",
+      "model_version": "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1",
+      "model_warning": "Unvalidated probability model; paper research only",
+      "paper_candidate": true,
+      "player": "Nils Lundkvist",
+      "player_id": 8480878,
+      "probability_edge": 0.1363037524769628,
+      "quote_age_seconds": 5.079696,
+      "side": "Under",
+      "collected_at": "2026-12-06T00:58:35.079696+00:00",
+      "actual_shots": null,
+      "result": "pending_or_unresolved",
+      "late_decimal_odds": null,
+      "late_implied_probability_change": null
+    },
+    {
+      "book": "bovada",
+      "book_updated_at": "2026-12-06T00:58:03Z",
+      "break_even_probability": 0.4347826086956522,
+      "decimal_odds": 2.3,
+      "event_id": "1b08f39f06abe1bee984e48e7724214d",
+      "expected_return": 0.09810951265591061,
+      "game_start": "2026-12-06T03:10:00Z",
+      "line": 1.5,
+      "market_no_vig_probability": 0.4087403598971723,
+      "model_fair_decimal_odds": 2.0945087657397408,
+      "model_probability": 0.47743891854604814,
+      "model_status": "ok",
+      "model_version": "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1",
+      "model_warning": "Unvalidated probability model; paper research only",
+      "paper_candidate": true,
+      "player": "Thomas Harley",
+      "player_id": 8481581,
+      "probability_edge": 0.042656309850395924,
+      "quote_age_seconds": 32.079696,
+      "side": "Under",
+      "collected_at": "2026-12-06T00:58:35.079696+00:00",
+      "actual_shots": null,
+      "result": "pending_or_unresolved",
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -40678,8 +40840,18 @@
       "quote_age_seconds": 61.836873,
       "side": "Over",
       "collected_at": "2026-12-05T18:59:28.836873+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betonlineag",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -40705,8 +40877,18 @@
       "quote_age_seconds": 126.836873,
       "side": "Over",
       "collected_at": "2026-12-05T18:59:28.836873+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 4,
+      "result": "win",
+      "hypothetical_unit_return": 1.4,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -40732,8 +40914,18 @@
       "quote_age_seconds": 87.836873,
       "side": "Under",
       "collected_at": "2026-12-05T18:59:28.836873+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 1,
+      "result": "win",
+      "hypothetical_unit_return": 0.5,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -40759,8 +40951,18 @@
       "quote_age_seconds": 126.836873,
       "side": "Over",
       "collected_at": "2026-12-05T18:59:28.836873+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 1,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -40786,8 +40988,18 @@
       "quote_age_seconds": 126.836873,
       "side": "Over",
       "collected_at": "2026-12-05T18:59:28.836873+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "win",
+      "hypothetical_unit_return": 0.5900000000000001,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -40813,8 +41025,18 @@
       "quote_age_seconds": 63.836873,
       "side": "Over",
       "collected_at": "2026-12-05T18:59:28.836873+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 3,
+      "result": "win",
+      "hypothetical_unit_return": 0.71,
+      "sportsbook_settlement": {
+        "book": "draftkings",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -40840,8 +41062,18 @@
       "quote_age_seconds": 87.836873,
       "side": "Under",
       "collected_at": "2026-12-05T18:59:28.836873+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 0,
+      "result": "win",
+      "hypothetical_unit_return": 0.48,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },

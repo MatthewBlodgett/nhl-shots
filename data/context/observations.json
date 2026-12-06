@@ -130069,5 +130069,505 @@
       "Hendrix Lapierre",
       "Ville Koivunen"
     ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8484938,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8484938,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Jason Robertson",
+      "Roope Hintz",
+      "Arttu Hyry"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478444,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478444,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Drew O'Connor",
+      "Marco Rossi",
+      "Brock Boeser"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8482055,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8482055,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Drew O'Connor",
+      "Marco Rossi",
+      "Brock Boeser"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8479425,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8479425,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Jamie Oleksiak",
+      "Filip Hronek"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478498,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478498,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Jake DeBrusk",
+      "Jacob Quillan",
+      "Paul Cotter"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8473994,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8473994,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Tyler Seguin",
+      "Sam Steel",
+      "Jamie Benn"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8480027,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8480027,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Jason Robertson",
+      "Roope Hintz",
+      "Arttu Hyry"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8483476,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8483476,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Liam Ohgren",
+      "Ty Mueller",
+      "Jonathan Lekkerimaki"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8484829,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8484829,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Justin Hryckowian",
+      "Wyatt Johnston",
+      "Mikko Rantanen"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8481024,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8481024,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Cole Reinhardt",
+      "Chase Wouters",
+      "Linus Karlsson"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8482079,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8482079,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Drew O'Connor",
+      "Marco Rossi",
+      "Brock Boeser"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478420,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478420,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Justin Hryckowian",
+      "Wyatt Johnston",
+      "Mikko Rantanen"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8480036,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8480036,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Esa Lindell",
+      "Miro Heiskanen"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8480878,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8480878,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Thomas Harley",
+      "Nils Lundkvist"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478449,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8478449,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Jason Robertson",
+      "Roope Hintz",
+      "Arttu Hyry"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8481581,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8481581,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Thomas Harley",
+      "Nils Lundkvist"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8475794,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8475794,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Tyler Seguin",
+      "Sam Steel",
+      "Jamie Benn"
+    ]
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "lineup_status",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8482740,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": "projected_in_lineup"
+  },
+  {
+    "certainty": "projected",
+    "event_id": "1b08f39f06abe1bee984e48e7724214d",
+    "evidence_sha256": "b5a7ed4aa03ca91c635db794d87f67e710e5c76c3407580d72f78ce1568b2cb9",
+    "field": "line_assignment",
+    "game_start": "2026-12-06T03:10:00Z",
+    "observed_at": "2026-12-06T00:58:35.079696+00:00",
+    "player_id": 8482740,
+    "published_at": "2026-12-06T00:23:05.688Z",
+    "source_url": "https://www.nhl.com/news/nhl-lineup-projections-2026-27-season",
+    "value": [
+      "Justin Hryckowian",
+      "Wyatt Johnston",
+      "Mikko Rantanen"
+    ]
   }
 ]

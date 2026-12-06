@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-05T18:58:59.539334+00:00
+Updated: 2026-12-06T00:58:33.160122+00:00
 
-Today's archive: **5 snapshots / 584 quotes**.
+Today's archive: **6 snapshots / 712 quotes**.
 
-Quotes with usable model history: 560. Blocked by history or team-change rules: 24.
+Quotes with usable model history: 680. Blocked by history or team-change rules: 32.
 
-API billing-cycle usage: 23 credits; 477 remaining.
+API billing-cycle usage: 24 credits; 476 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -37,8 +37,8 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 | Dougie Hamilton | bovada | Over 2.5 | 2.400 | 49.1% | 17.8% |
 | Darren Raddysh | bovada | Over 2.5 | 2.100 | 56.0% | 17.6% |
 | Taylor Hall | betmgm | Under 2.5 | 1.740 | 67.5% | 17.4% |
-| Miro Heiskanen | betmgm | Under 1.5 | 2.450 | 47.8% | 17.1% |
 | William Nylander | bovada | Over 1.5 | 1.650 | 70.7% | 16.7% |
 | William Nylander | betmgm | Over 1.5 | 1.650 | 70.7% | 16.7% |
+| Marco Kasper | draftkings | Over 1.5 | 2.100 | 55.6% | 16.7% |
 
 These are archived observations, not a statement that the price remains available.
