@@ -1,20 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-07T00:14:38.533487+00:00",
-  "last_success_at": "2026-12-07T00:14:38.533487+00:00",
+  "last_attempt_at": "2026-12-07T08:58:57.997128+00:00",
+  "last_success_at": "2026-12-07T08:58:57.997128+00:00",
   "consecutive_failures": 0,
   "quota": {
-    "used": 30,
-    "remaining": 470
+    "used": 31,
+    "remaining": 469
   },
   "recent_runs": [
-    {
-      "at": "2026-10-17T00:29:58.267700+00:00",
-      "success": true,
-      "requests": 2,
-      "snapshots": 2,
-      "errors": []
-    },
     {
       "at": "2026-10-17T05:00:24.838692+00:00",
       "success": true,
@@ -1407,21 +1400,28 @@
       "requests": 2,
       "snapshots": 2,
       "errors": []
+    },
+    {
+      "at": "2026-12-07T08:58:57.997128+00:00",
+      "success": true,
+      "requests": 1,
+      "snapshots": 1,
+      "errors": []
     }
   ],
   "recent_blocked_quote_counts": {
-    "eligible": 7752,
-    "insufficient_prior_season_history": 563,
-    "outside_studied_lines": 34,
+    "eligible": 7820,
+    "insufficient_prior_season_history": 567,
     "team_change_review_required": 28,
+    "outside_studied_lines": 34,
     "player_unmatched_or_ambiguous": 4
   },
-  "observed_games_last_14_days": 56,
-  "missing_elapsed_windows_on_observed_games": 94,
-  "unsettled_games_more_than_6_hours_after_start": 3,
+  "observed_games_last_14_days": 59,
+  "missing_elapsed_windows_on_observed_games": 92,
+  "unsettled_games_more_than_6_hours_after_start": 4,
   "quota_paused": false,
-  "discovered_games_last_14_days": 105,
-  "selected_games_without_snapshots": 5,
+  "discovered_games_last_14_days": 108,
+  "selected_games_without_snapshots": 7,
   "sampling_policies": {
     "2026-10-03": "hash_five_v2",
     "2026-10-04": "hash_five_v2",
@@ -1485,7 +1485,8 @@
     "2026-12-03": "hash_five_v2",
     "2026-12-04": "hash_five_v2",
     "2026-12-05": "hash_five_v2",
-    "2026-12-06": "hash_five_v2"
+    "2026-12-06": "hash_five_v2",
+    "2026-12-07": "hash_five_v2"
   },
   "planned_omitted_windows": 38,
   "limitations": [
