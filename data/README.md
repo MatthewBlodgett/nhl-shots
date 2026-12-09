@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-09T05:04:56.328125+00:00
+Updated: 2026-12-09T18:58:09.560937+00:00
 
-Today's archive: **5 snapshots / 754 quotes**.
+Today's archive: **3 snapshots / 420 quotes**.
 
-Quotes with usable model history: 680. Blocked by history or team-change rules: 66.
+Quotes with usable model history: 396. Blocked by history or team-change rules: 18.
 
-API billing-cycle usage: 39 credits; 461 remaining.
+API billing-cycle usage: 42 credits; 458 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Kaapo Kakko | betonlineag | Under 1.5 | 1.970 | 70.1% | 38.1% |
-| Kaapo Kakko | draftkings | Under 1.5 | 1.950 | 70.1% | 36.7% |
-| Kaapo Kakko | betmgm | Under 1.5 | 1.950 | 70.1% | 36.7% |
-| Mackie Samoskevich | betmgm | Under 1.5 | 2.650 | 48.5% | 28.5% |
-| Matthew Wood | betmgm | Under 1.5 | 2.050 | 61.9% | 26.9% |
-| Neal Pionk | betmgm | Over 1.5 | 2.250 | 54.5% | 22.7% |
-| Mackie Samoskevich | bovada | Under 2.5 | 1.650 | 73.9% | 22.0% |
-| Jake Neighbours | bovada | Under 1.5 | 2.100 | 57.9% | 21.6% |
-| Mackie Samoskevich | draftkings | Under 2.5 | 1.610 | 73.9% | 19.0% |
-| Jake Neighbours | draftkings | Under 1.5 | 2.050 | 57.9% | 18.7% |
-| Frederick Gaudreau | betmgm | Under 1.5 | 1.620 | 73.1% | 18.4% |
-| Michael Bunting | betmgm | Over 1.5 | 2.450 | 48.2% | 18.2% |
-| Sean Couturier | betonlineag | Under 1.5 | 1.920 | 61.0% | 17.2% |
-| Yegor Sharangovich | bovada | Under 1.5 | 2.150 | 54.4% | 17.0% |
-| Brady Skjei | betmgm | Under 1.5 | 1.650 | 70.7% | 16.7% |
-| Mackie Samoskevich | betonlineag | Under 2.5 | 1.570 | 73.9% | 16.0% |
-| Adam Gaudette | betmgm | Under 1.5 | 1.670 | 69.4% | 15.9% |
-| Matvei Michkov | betmgm | Under 1.5 | 2.150 | 53.7% | 15.4% |
-| Michael Misa | draftkings | Under 1.5 | 1.950 | 58.7% | 14.5% |
-| Yegor Sharangovich | draftkings | Under 1.5 | 2.100 | 54.4% | 14.3% |
+| Darren Raddysh | bovada | Over 2.5 | 2.400 | 55.6% | 33.4% |
+| Darren Raddysh | betonlineag | Over 2.5 | 2.300 | 55.6% | 27.8% |
+| Darren Raddysh | fanduel | Over 2.5 | 2.300 | 55.6% | 27.8% |
+| Darren Raddysh | draftkings | Over 2.5 | 2.250 | 55.6% | 25.0% |
+| Darren Raddysh | betmgm | Over 2.5 | 2.200 | 55.6% | 22.3% |
+| Mikko Rantanen | bovada | Under 2.5 | 1.800 | 67.9% | 22.2% |
+| Trevor Moore | betonlineag | Over 1.5 | 1.770 | 68.0% | 20.4% |
+| Trevor Moore | betmgm | Over 1.5 | 1.740 | 68.0% | 18.4% |
+| Jack Roslovic | draftkings | Over 1.5 | 1.800 | 64.9% | 16.9% |
+| Trevor Moore | draftkings | Over 1.5 | 1.710 | 68.0% | 16.3% |
+| Brandt Clarke | draftkings | Under 1.5 | 2.450 | 47.5% | 16.3% |
+| Jack Roslovic | betonlineag | Over 1.5 | 1.760 | 64.9% | 14.3% |
+| Kiefer Sherwood | bovada | Over 1.5 | 1.910 | 59.8% | 14.2% |
+| Brandt Clarke | betonlineag | Under 1.5 | 2.400 | 47.5% | 13.9% |
+| Justin Hryckowian | betonlineag | Under 1.5 | 1.640 | 69.5% | 13.9% |
+| Trevor Moore | bovada | Over 1.5 | 1.670 | 68.0% | 13.6% |
+| Mikko Rantanen | draftkings | Under 2.5 | 1.670 | 67.9% | 13.3% |
+| Mikko Rantanen | betonlineag | Under 2.5 | 1.670 | 67.9% | 13.3% |
+| Mikko Rantanen | betmgm | Under 2.5 | 1.670 | 67.9% | 13.3% |
+| Kirill Marchenko | fanduel | Over 2.5 | 2.540 | 44.5% | 13.2% |
 
 These are archived observations, not a statement that the price remains available.
