@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-11T02:00:42.984177+00:00
+Updated: 2026-12-11T18:10:52.828932+00:00
 
-Today's archive: **3 snapshots / 378 quotes**.
+Today's archive: **4 snapshots / 528 quotes**.
 
-Quotes with usable model history: 350. Blocked by history or team-change rules: 22.
+Quotes with usable model history: 500. Blocked by history or team-change rules: 22.
 
-API billing-cycle usage: 45 credits; 455 remaining.
+API billing-cycle usage: 49 credits; 451 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Liam Ohgren | betmgm | Under 1.5 | 2.650 | 54.0% | 43.0% |
-| Frederick Gaudreau | draftkings | Under 1.5 | 1.690 | 73.8% | 24.8% |
-| Dylan Holloway | betonlineag | Over 2.5 | 2.460 | 50.1% | 23.3% |
-| Dylan Holloway | fanduel | Over 2.5 | 2.460 | 50.1% | 23.3% |
-| Liam Ohgren | betonlineag | Under 2.5 | 1.570 | 78.5% | 23.3% |
-| Frederick Gaudreau | betonlineag | Under 1.5 | 1.660 | 73.8% | 22.6% |
-| Marco Rossi | betmgm | Under 1.5 | 2.200 | 55.5% | 22.0% |
-| Marco Rossi | bovada | Under 1.5 | 2.200 | 55.5% | 22.0% |
-| Liam Ohgren | fanduel | Under 2.5 | 1.550 | 78.5% | 21.7% |
-| Liam Ohgren | draftkings | Under 2.5 | 1.540 | 78.5% | 21.0% |
-| Liam Ohgren | bovada | Under 2.5 | 1.540 | 78.5% | 21.0% |
-| Marco Rossi | fanduel | Under 1.5 | 2.180 | 55.5% | 20.9% |
-| Marco Rossi | betonlineag | Under 1.5 | 2.170 | 55.5% | 20.3% |
-| Marco Rossi | draftkings | Under 1.5 | 2.150 | 55.5% | 19.2% |
-| Dylan Holloway | betmgm | Over 1.5 | 1.610 | 73.6% | 18.5% |
-| Kaapo Kakko | betmgm | Under 1.5 | 1.670 | 70.9% | 18.4% |
-| Dylan Holloway | bovada | Over 2.5 | 2.350 | 50.1% | 17.8% |
-| MacKenzie Weegar | betonlineag | Under 1.5 | 2.200 | 53.2% | 17.0% |
-| Brock Boeser | betmgm | Under 2.5 | 1.670 | 68.5% | 14.4% |
-| Brock Boeser | bovada | Under 2.5 | 1.670 | 68.5% | 14.4% |
+| Matthew Schaefer | bovada | Over 2.5 | 2.150 | 62.3% | 34.0% |
+| Bo Horvat | bovada | Over 2.5 | 2.250 | 58.5% | 31.7% |
+| Matthew Schaefer | draftkings | Over 2.5 | 2.100 | 62.3% | 30.9% |
+| Matvei Michkov | betonlineag | Under 1.5 | 2.460 | 52.2% | 28.4% |
+| Matthew Schaefer | betonlineag | Over 2.5 | 2.040 | 62.3% | 27.1% |
+| Matthew Schaefer | fanduel | Over 2.5 | 2.040 | 62.3% | 27.1% |
+| Mathew Barzal | fanduel | Over 1.5 | 1.820 | 69.7% | 26.9% |
+| Matvei Michkov | fanduel | Under 1.5 | 2.420 | 52.2% | 26.3% |
+| Bo Horvat | draftkings | Over 2.5 | 2.150 | 58.5% | 25.8% |
+| Matvei Michkov | draftkings | Under 1.5 | 2.400 | 52.2% | 25.3% |
+| Bo Horvat | fanduel | Over 2.5 | 2.140 | 58.5% | 25.3% |
+| Mathew Barzal | betonlineag | Over 1.5 | 1.780 | 69.7% | 24.1% |
+| Emmitt Finnie | betonlineag | Under 1.5 | 2.440 | 50.8% | 24.0% |
+| Mathew Barzal | bovada | Over 1.5 | 1.770 | 69.7% | 23.4% |
+| Bo Horvat | betonlineag | Over 2.5 | 2.100 | 58.5% | 22.9% |
+| Emmitt Finnie | betmgm | Under 1.5 | 2.400 | 50.8% | 21.9% |
+| Matthew Schaefer | betmgm | Over 2.5 | 1.950 | 62.3% | 21.5% |
+| Mathew Barzal | draftkings | Over 1.5 | 1.740 | 69.7% | 21.3% |
+| Matvei Michkov | betmgm | Under 2.5 | 1.570 | 77.1% | 21.1% |
+| Matvei Michkov | bovada | Under 1.5 | 2.300 | 52.2% | 20.1% |
 
 These are archived observations, not a statement that the price remains available.
