@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-14T05:40:34.064795+00:00
+Updated: 2026-12-14T23:31:08.929221+00:00
 
-Today's archive: **4 snapshots / 508 quotes**.
+Today's archive: **4 snapshots / 502 quotes**.
 
-Quotes with usable model history: 492. Blocked by history or team-change rules: 16.
+Quotes with usable model history: 436. Blocked by history or team-change rules: 42.
 
-API billing-cycle usage: 54 credits; 446 remaining.
+API billing-cycle usage: 58 credits; 442 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Gage Goncalves | draftkings | Under 1.5 | 1.950 | 65.0% | 26.7% |
-| Gage Goncalves | betmgm | Under 1.5 | 1.950 | 65.0% | 26.7% |
-| Gage Goncalves | bovada | Under 1.5 | 1.950 | 65.0% | 26.7% |
-| Gage Goncalves | betonlineag | Under 1.5 | 1.930 | 65.0% | 25.4% |
-| Adam Fox | draftkings | Under 1.5 | 2.150 | 58.0% | 24.6% |
-| Adam Fox | bovada | Under 1.5 | 2.150 | 58.0% | 24.6% |
-| Adam Fox | betonlineag | Under 1.5 | 2.120 | 58.0% | 22.9% |
-| Ilya Mikheyev | draftkings | Under 1.5 | 2.150 | 56.5% | 21.5% |
-| Ilya Mikheyev | betmgm | Under 1.5 | 2.150 | 56.5% | 21.5% |
-| Ilya Mikheyev | betonlineag | Under 1.5 | 2.130 | 56.5% | 20.3% |
-| Dylan Holloway | betmgm | Over 2.5 | 2.400 | 49.9% | 19.9% |
-| Ilya Mikheyev | bovada | Under 1.5 | 2.100 | 56.5% | 18.6% |
-| Tye Kartye | betmgm | Under 1.5 | 2.200 | 53.2% | 17.0% |
-| Zemgus Girgensons | draftkings | Under 1.5 | 1.910 | 60.9% | 16.3% |
-| Adam Fox | betmgm | Under 1.5 | 2.000 | 58.0% | 16.0% |
-| William Nylander | fanduel | Over 2.5 | 2.540 | 45.2% | 14.9% |
-| Charle-Edouard D'Astous | betmgm | Under 1.5 | 1.800 | 63.0% | 13.4% |
-| Tye Kartye | betonlineag | Under 1.5 | 2.130 | 53.2% | 13.2% |
-| Jackson LaCombe | betmgm | Under 1.5 | 1.670 | 67.6% | 13.0% |
-| Adam Fantilli | draftkings | Over 2.5 | 2.350 | 48.0% | 12.8% |
+| Dylan Larkin | bovada | Over 2.5 | 2.000 | 63.3% | 26.6% |
+| Dylan Larkin | draftkings | Over 2.5 | 1.950 | 63.3% | 23.4% |
+| Dylan Larkin | betonlineag | Over 2.5 | 1.950 | 63.3% | 23.4% |
+| Dylan Larkin | betmgm | Over 2.5 | 1.950 | 63.3% | 23.4% |
+| Marco Rossi | draftkings | Under 1.5 | 2.150 | 56.7% | 21.9% |
+| Marco Rossi | bovada | Under 1.5 | 2.150 | 56.7% | 21.9% |
+| Marco Rossi | betonlineag | Under 1.5 | 2.100 | 56.7% | 19.1% |
+| Martin Necas | draftkings | Over 2.5 | 2.350 | 50.2% | 18.0% |
+| Nick Schmaltz | betonlineag | Over 2.5 | 2.520 | 46.3% | 16.7% |
+| Barrett Hayton | betmgm | Over 1.5 | 2.000 | 58.0% | 15.9% |
+| Matvei Michkov | bovada | Under 1.5 | 2.250 | 51.4% | 15.6% |
+| Anton Lundell | betmgm | Over 1.5 | 1.830 | 62.8% | 15.0% |
+| Anton Lundell | betonlineag | Over 1.5 | 1.810 | 62.8% | 13.7% |
+| Liam Ohgren | betonlineag | Under 1.5 | 2.100 | 54.0% | 13.5% |
+| Liam Ohgren | betmgm | Under 1.5 | 2.100 | 54.0% | 13.5% |
+| Liam Ohgren | bovada | Under 1.5 | 2.100 | 54.0% | 13.5% |
+| Martin Necas | betonlineag | Over 2.5 | 2.260 | 50.2% | 13.5% |
+| Marco Rossi | betmgm | Under 1.5 | 2.000 | 56.7% | 13.4% |
+| Sam Reinhart | fanduel | Over 2.5 | 2.220 | 50.7% | 12.4% |
+| Logan Cooley | bovada | Under 1.5 | 2.350 | 47.5% | 11.6% |
 
 These are archived observations, not a statement that the price remains available.
