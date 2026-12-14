@@ -940,6 +940,10 @@
       "at": "2026-10-19T20:14:50.861958+00:00",
       "status": "saved"
     },
+    "7ba233f382e63016355e276684b26426:middle": {
+      "at": "2026-12-14T23:31:09.111196+00:00",
+      "status": "reserved"
+    },
     "7bfae1a5166976e5ca05e92319277910:middle": {
       "at": "2026-10-31T22:50:32.336816+00:00",
       "status": "saved"
@@ -1963,7 +1967,8 @@
     "2026-12-10": "hash_five_v2",
     "2026-12-11": "hash_five_v2",
     "2026-12-12": "hash_five_v2",
-    "2026-12-13": "hash_five_v2"
+    "2026-12-13": "hash_five_v2",
+    "2026-12-14": "hash_five_v2"
   },
   "days": {
     "2026-10-02": [
@@ -2404,6 +2409,12 @@
       "40386ec9a74f06ef333feb616ce2e470",
       "6074c2820bced8cf7d8d9bc4e218cbdc",
       "276ad6717232798cfd35865859193bef"
+    ],
+    "2026-12-14": [
+      "7ba233f382e63016355e276684b26426",
+      "c7ed911153c1c0493da9e34be3a3e19e",
+      "c4649c4ee56efffa22f0aad2beac71dc",
+      "bd20d3f4bacbceffcebb8afae3e454b3"
     ]
   },
   "event_census": {
@@ -5907,6 +5918,20 @@
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
+    "7ba233f382e63016355e276684b26426": {
+      "event": {
+        "away_team": "Vancouver Canucks",
+        "commence_time": "2026-12-15T03:10:00Z",
+        "home_team": "San Jose Sharks",
+        "id": "7ba233f382e63016355e276684b26426",
+        "sport_key": "icehockey_nhl",
+        "sport_title": "NHL"
+      },
+      "first_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "last_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "sampling_policy": "hash_five_v2",
+      "selected": true
+    },
     "7bca03cc186cb70bd12d060ededa8842": {
       "event": {
         "away_team": "Los Angeles Kings",
@@ -7769,6 +7794,20 @@
       "sampling_policy": "hash_five_v2",
       "selected": false
     },
+    "bd20d3f4bacbceffcebb8afae3e454b3": {
+      "event": {
+        "away_team": "Utah Mammoth",
+        "commence_time": "2026-12-15T02:10:00Z",
+        "home_team": "Colorado Avalanche",
+        "id": "bd20d3f4bacbceffcebb8afae3e454b3",
+        "sport_key": "icehockey_nhl",
+        "sport_title": "NHL"
+      },
+      "first_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "last_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "sampling_policy": "hash_five_v2",
+      "selected": true
+    },
     "bddca6412454c40a2860b4e2e3e85968": {
       "event": {
         "away_team": "Ottawa Senators",
@@ -7923,6 +7962,20 @@
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
+    "c4649c4ee56efffa22f0aad2beac71dc": {
+      "event": {
+        "away_team": "Florida Panthers",
+        "commence_time": "2026-12-15T00:10:00Z",
+        "home_team": "Philadelphia Flyers",
+        "id": "c4649c4ee56efffa22f0aad2beac71dc",
+        "sport_key": "icehockey_nhl",
+        "sport_title": "NHL"
+      },
+      "first_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "last_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "sampling_policy": "hash_five_v2",
+      "selected": true
+    },
     "c4ac537963707b247ad9e4eab06c15de": {
       "event": {
         "away_team": "Vancouver Canucks",
@@ -8020,6 +8073,20 @@
       "last_seen_at": "2026-11-29T03:44:58.722682+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": false
+    },
+    "c7ed911153c1c0493da9e34be3a3e19e": {
+      "event": {
+        "away_team": "Edmonton Oilers",
+        "commence_time": "2026-12-15T00:40:00Z",
+        "home_team": "Montr\u00e9al Canadiens",
+        "id": "c7ed911153c1c0493da9e34be3a3e19e",
+        "sport_key": "icehockey_nhl",
+        "sport_title": "NHL"
+      },
+      "first_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "last_seen_at": "2026-12-14T23:31:08.929221+00:00",
+      "sampling_policy": "hash_five_v2",
+      "selected": true
     },
     "c7f455eb3013583ec1f49f025b777801": {
       "event": {
