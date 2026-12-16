@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:04:19.986669+00:00",
+  "generated_at": "2026-12-16T18:57:51.441723+00:00",
   "policy": {
     "schema_version": 1,
     "stage": "middle",
@@ -10,20 +10,20 @@
     "confidence_interval": "1000 game-cluster resamples; minimum 20 settled games",
     "settlement": "official full-game SOG; unverified sportsbook participation and void rules"
   },
-  "snapshot_count": 477,
-  "quote_count": 62457,
+  "snapshot_count": 481,
+  "quote_count": 62997,
   "blocked_quote_counts": {
     "insufficient_current_season_history": 610,
     "team_change_review_required": 1532,
-    "eligible": 54732,
+    "eligible": 55194,
     "nhl_game_unmatched": 1324,
-    "insufficient_prior_season_history": 3553,
-    "player_unmatched_or_ambiguous": 550,
-    "outside_studied_lines": 138,
+    "insufficient_prior_season_history": 3613,
+    "player_unmatched_or_ambiguous": 560,
+    "outside_studied_lines": 146,
     "stale_or_future_quote": 18
   },
-  "unique_observed_events": 288,
-  "unique_observed_player_games": 4990,
+  "unique_observed_events": 292,
+  "unique_observed_player_games": 5066,
   "eligible_middle_player_games": 2709,
   "versions": {
     "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1": {
