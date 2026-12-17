@@ -1,20 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-17T00:57:42.272832+00:00",
-  "last_success_at": "2026-12-17T00:57:42.272832+00:00",
+  "last_attempt_at": "2026-12-17T07:18:22.418970+00:00",
+  "last_success_at": "2026-12-17T07:18:22.418970+00:00",
   "consecutive_failures": 0,
   "quota": {
     "used": 69,
     "remaining": 431
   },
   "recent_runs": [
-    {
-      "at": "2026-10-19T14:41:39.302029+00:00",
-      "success": true,
-      "requests": 4,
-      "snapshots": 4,
-      "errors": []
-    },
     {
       "at": "2026-10-19T20:15:10.203328+00:00",
       "success": true,
@@ -1407,6 +1400,13 @@
       "requests": 3,
       "snapshots": 3,
       "errors": []
+    },
+    {
+      "at": "2026-12-17T07:18:22.418970+00:00",
+      "success": true,
+      "requests": 0,
+      "snapshots": 0,
+      "errors": []
     }
   ],
   "recent_blocked_quote_counts": {
@@ -1417,12 +1417,12 @@
     "outside_studied_lines": 30,
     "insufficient_current_season_history": 4
   },
-  "observed_games_last_14_days": 64,
-  "missing_elapsed_windows_on_observed_games": 121,
+  "observed_games_last_14_days": 67,
+  "missing_elapsed_windows_on_observed_games": 118,
   "unsettled_games_more_than_6_hours_after_start": 9,
   "quota_paused": false,
-  "discovered_games_last_14_days": 104,
-  "selected_games_without_snapshots": 11,
+  "discovered_games_last_14_days": 110,
+  "selected_games_without_snapshots": 14,
   "sampling_policies": {
     "2026-10-03": "hash_five_v2",
     "2026-10-04": "hash_five_v2",
@@ -1496,9 +1496,10 @@
     "2026-12-13": "hash_five_v2",
     "2026-12-14": "hash_five_v2",
     "2026-12-15": "hash_five_v2",
-    "2026-12-16": "hash_five_v2"
+    "2026-12-16": "hash_five_v2",
+    "2026-12-17": "hash_five_v2"
   },
-  "planned_omitted_windows": 42,
+  "planned_omitted_windows": 43,
   "limitations": [
     "No external notifications. A failed GitHub runner cannot update this file.",
     "Discovery coverage starts with census deployment; games never discovered remain unknown."
