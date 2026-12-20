@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T01:56:23.815859+00:00",
+  "generated_at": "2026-12-20T08:10:32.795243+00:00",
   "policy": {
     "schema_version": 1,
     "stage": "middle",
@@ -27,11 +27,11 @@
   "eligible_middle_player_games": 2995,
   "versions": {
     "09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1": {
-      "forecast_player_games": 2333,
-      "brier": 0.24975404439168958,
-      "matched_market_games": 2333,
-      "matched_model_brier": 0.24975404439168958,
-      "market_no_vig_brier": 0.24562781723605995,
+      "forecast_player_games": 2389,
+      "brier": 0.24945174202205578,
+      "matched_market_games": 2389,
+      "matched_model_brier": 0.24945174202205578,
+      "market_no_vig_brier": 0.24543831541377178,
       "calibration": [
         {
           "lower": 0.1,
@@ -45,52 +45,52 @@
         },
         {
           "lower": 0.2,
-          "count": 89,
-          "predicted": 0.26712100186388676,
-          "observed": 0.48314606741573035,
+          "count": 91,
+          "predicted": 0.2661491584088569,
+          "observed": 0.4725274725274725,
           "observed_wilson_95": [
-            0.3821909362267175,
-            0.5854959627496036
+            0.3731563037535908,
+            0.5741242145000025
           ]
         },
         {
           "lower": 0.3,
-          "count": 429,
-          "predicted": 0.35718994822670397,
-          "observed": 0.40792540792540793,
+          "count": 439,
+          "predicted": 0.3568388111262679,
+          "observed": 0.4123006833712984,
           "observed_wilson_95": [
-            0.36243654063004416,
-            0.4550486548779662
+            0.3672075659309535,
+            0.45891536380283837
           ]
         },
         {
           "lower": 0.4,
-          "count": 921,
-          "predicted": 0.4538770501331707,
-          "observed": 0.44408251900108575,
+          "count": 945,
+          "predicted": 0.4538049998273269,
+          "observed": 0.4433862433862434,
           "observed_wilson_95": [
-            0.4122911392951165,
-            0.4763384379211333
+            0.41200442274915305,
+            0.47522649124112726
           ]
         },
         {
           "lower": 0.5,
-          "count": 654,
-          "predicted": 0.5425383095181652,
-          "observed": 0.5107033639143731,
+          "count": 672,
+          "predicted": 0.5424023684123144,
+          "observed": 0.5148809523809523,
           "observed_wilson_95": [
-            0.47244058700761293,
-            0.5488411318742576
+            0.47711624608531994,
+            0.5524764868864297
           ]
         },
         {
           "lower": 0.6,
-          "count": 217,
-          "predicted": 0.6379141225192079,
-          "observed": 0.5990783410138248,
+          "count": 219,
+          "predicted": 0.6378112659114635,
+          "observed": 0.6027397260273972,
           "observed_wilson_95": [
-            0.5326939788501237,
-            0.6620157135266749
+            0.536696053604523,
+            0.6652411071410468
           ]
         },
         {
@@ -105,26 +105,26 @@
         }
       ],
       "paper_decisions": 1085,
-      "resolved": 1050,
-      "unresolved": 35,
-      "hypothetical_profit_units": -33.93000000000001,
-      "hypothetical_roi": -0.03231428571428572,
+      "resolved": 1073,
+      "unresolved": 12,
+      "hypothetical_profit_units": -36.220000000000006,
+      "hypothetical_roi": -0.03375582479030755,
       "maximum_game_settled_drawdown_units": 50.699999999999996,
       "roi_interval": {
-        "games": 149,
-        "lower": -0.09229066410009625,
-        "upper": 0.027616221562809094,
+        "games": 152,
+        "lower": -0.09443062200956938,
+        "upper": 0.02786341463414634,
         "status": "descriptive_interval_not_a_profitability_guarantee"
       },
-      "incomplete_games_excluded_from_drawdown": 14,
+      "incomplete_games_excluded_from_drawdown": 12,
       "sportsbook_supported_decisions": 0,
       "sportsbook_unresolved_decisions": 1085,
       "price_movement_pairs": 128,
       "mean_late_implied_probability_change": 0.002823880113752028,
       "matched_brier_difference_interval": {
-        "games": 149,
-        "lower": 0.0015832160179606576,
-        "upper": 0.00679484239727966,
+        "games": 152,
+        "lower": 0.0012644958981619819,
+        "upper": 0.00674774492204797,
         "status": "descriptive_paired_game_cluster_interval"
       }
     },
@@ -8018,8 +8018,18 @@
       "quote_age_seconds": 31.105419,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betonlineag",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8046,7 +8056,17 @@
       "side": "Under",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
       "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "result": "unresolved_player_or_participation",
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed",
+          "participation_or_stat_missing"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8072,8 +8092,18 @@
       "quote_age_seconds": 114.105419,
       "side": "Over",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "win",
+      "hypothetical_unit_return": 0.8300000000000001,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8099,8 +8129,18 @@
       "quote_age_seconds": 31.105419,
       "side": "Over",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 5,
+      "result": "win",
+      "hypothetical_unit_return": 1.0899999999999999,
+      "sportsbook_settlement": {
+        "book": "betonlineag",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8126,8 +8166,18 @@
       "quote_age_seconds": 44.105419,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 1,
+      "result": "win",
+      "hypothetical_unit_return": 0.69,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8153,8 +8203,18 @@
       "quote_age_seconds": 44.105419,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 5,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8180,8 +8240,18 @@
       "quote_age_seconds": 31.105419,
       "side": "Over",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 3,
+      "result": "win",
+      "hypothetical_unit_return": 1.1800000000000002,
+      "sportsbook_settlement": {
+        "book": "betonlineag",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8207,8 +8277,18 @@
       "quote_age_seconds": 44.105419,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 0,
+      "result": "win",
+      "hypothetical_unit_return": 0.6499999999999999,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8234,8 +8314,18 @@
       "quote_age_seconds": 114.105419,
       "side": "Over",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "win",
+      "hypothetical_unit_return": 1.2000000000000002,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8261,8 +8351,18 @@
       "quote_age_seconds": 44.105419,
       "side": "Over",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 0,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -8288,8 +8388,18 @@
       "quote_age_seconds": 31.105419,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:31.105419+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 1,
+      "result": "win",
+      "hypothetical_unit_return": 0.5900000000000001,
+      "sportsbook_settlement": {
+        "book": "betonlineag",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -28762,8 +28872,18 @@
       "quote_age_seconds": 17.923194,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:44.923194+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "win",
+      "hypothetical_unit_return": 0.95,
+      "sportsbook_settlement": {
+        "book": "draftkings",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -28789,8 +28909,18 @@
       "quote_age_seconds": 38.923194,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:44.923194+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 3,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -28816,8 +28946,18 @@
       "quote_age_seconds": 38.923194,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:44.923194+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 1,
+      "result": "win",
+      "hypothetical_unit_return": 0.95,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -28843,8 +28983,18 @@
       "quote_age_seconds": 38.923194,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:44.923194+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -28870,8 +29020,18 @@
       "quote_age_seconds": 38.923194,
       "side": "Over",
       "collected_at": "2026-12-19T23:01:44.923194+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 1,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -28897,8 +29057,18 @@
       "quote_age_seconds": 38.923194,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:44.923194+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 0,
+      "result": "win",
+      "hypothetical_unit_return": 0.9099999999999999,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -28924,8 +29094,18 @@
       "quote_age_seconds": 111.923194,
       "side": "Under",
       "collected_at": "2026-12-19T23:01:44.923194+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 4,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -49174,8 +49354,18 @@
       "quote_age_seconds": 16.888947,
       "side": "Over",
       "collected_at": "2026-12-20T01:55:58.888947+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 1,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "draftkings",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -49201,8 +49391,18 @@
       "quote_age_seconds": 75.888947,
       "side": "Under",
       "collected_at": "2026-12-20T01:55:58.888947+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "win",
+      "hypothetical_unit_return": 0.6699999999999999,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -49228,8 +49428,18 @@
       "quote_age_seconds": 75.888947,
       "side": "Under",
       "collected_at": "2026-12-20T01:55:58.888947+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -49255,8 +49465,18 @@
       "quote_age_seconds": 16.888947,
       "side": "Under",
       "collected_at": "2026-12-20T01:55:58.888947+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "draftkings",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -49282,8 +49502,18 @@
       "quote_age_seconds": 75.888947,
       "side": "Under",
       "collected_at": "2026-12-20T01:55:58.888947+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "bovada",
+        "reasons": [
+          "rules_incomplete"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
@@ -49309,8 +49539,18 @@
       "quote_age_seconds": 39.888947,
       "side": "Under",
       "collected_at": "2026-12-20T01:55:58.888947+00:00",
-      "actual_shots": null,
-      "result": "pending_or_unresolved",
+      "actual_shots": 2,
+      "result": "loss",
+      "hypothetical_unit_return": -1,
+      "sportsbook_settlement": {
+        "book": "betmgm",
+        "reasons": [
+          "book_not_reviewed"
+        ],
+        "rule_revision": "2026-10-02-review-1",
+        "status": "unresolved",
+        "warning": "Official SOG result is a statistical paper outcome, not an executable settlement."
+      },
       "late_decimal_odds": null,
       "late_implied_probability_change": null
     },
