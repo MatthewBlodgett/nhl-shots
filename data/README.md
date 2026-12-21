@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-21T01:34:10.043585+00:00
+Updated: 2026-12-21T07:55:44.166859+00:00
 
-Today's archive: **9 snapshots / 1086 quotes**.
+Today's archive: **1 snapshots / 78 quotes**.
 
-Quotes with usable model history: 1026. Blocked by history or team-change rules: 60.
+Quotes with usable model history: 68. Blocked by history or team-change rules: 10.
 
-API billing-cycle usage: 105 credits; 395 remaining.
+API billing-cycle usage: 106 credits; 394 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,20 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Jamie Benn | draftkings | Under 1.5 | 1.870 | 65.9% | 23.3% |
-| Jamie Benn | betonlineag | Under 1.5 | 1.870 | 65.9% | 23.3% |
-| Trevor Moore | betonlineag | Over 1.5 | 1.840 | 67.0% | 23.2% |
-| Trevor Moore | betmgm | Over 1.5 | 1.830 | 67.0% | 22.6% |
-| Gabriel Landeskog | betmgm | Under 1.5 | 2.650 | 45.8% | 21.3% |
-| Adrian Kempe | draftkings | Over 2.5 | 2.150 | 56.3% | 20.9% |
-| Trevor Moore | draftkings | Over 1.5 | 1.800 | 67.0% | 20.6% |
-| Trevor Moore | bovada | Over 1.5 | 1.800 | 67.0% | 20.6% |
-| Neal Pionk | draftkings | Over 1.5 | 2.200 | 54.4% | 19.6% |
-| Neal Pionk | bovada | Over 1.5 | 2.200 | 54.4% | 19.6% |
-| Cale Makar | draftkings | Under 3.5 | 1.800 | 66.0% | 18.8% |
-| Cale Makar | bovada | Under 3.5 | 1.800 | 66.0% | 18.8% |
-| Adrian Kempe | bovada | Over 2.5 | 2.100 | 56.3% | 18.1% |
-| Neal Pionk | betonlineag | Over 1.5 | 2.170 | 54.4% | 18.0% |
-| Bobby McMann | betmgm | Over 2.5 | 2.400 | 48.9% | 17.5% |
-| Adrian Kempe | betonlineag | Over 2.5 | 2.060 | 56.3% | 15.9% |
-| Timo Meier | draftkings | Over 2.5 | 1.770 | 65.1% | 15.1% |
-| Gabriel Landeskog | bovada | Under 2.5 | 1.610 | 71.4% | 15.0% |
-| Josh Doan | bovada | Under 2.5 | 1.690 | 68.0% | 14.9% |
-| Neal Pionk | betmgm | Over 1.5 | 2.100 | 54.4% | 14.2% |
+| Darren Raddysh | betonlineag | Over 2.5 | 2.170 | 54.9% | 19.1% |
+| Darren Raddysh | fanduel | Over 2.5 | 2.160 | 54.9% | 18.6% |
+| Darren Raddysh | draftkings | Over 2.5 | 2.150 | 54.9% | 18.0% |
+| Jack Roslovic | betonlineag | Over 1.5 | 1.850 | 63.4% | 17.3% |
+| Pierre-Luc Dubois | betonlineag | Under 1.5 | 1.980 | 57.8% | 14.4% |
+| Jack Roslovic | draftkings | Over 1.5 | 1.800 | 63.4% | 14.1% |
+| Pierre-Luc Dubois | draftkings | Under 1.5 | 1.910 | 57.8% | 10.3% |
+| William Nylander | fanduel | Over 2.5 | 2.460 | 44.4% | 9.1% |
+| John Tavares | betonlineag | Over 1.5 | 1.760 | 62.0% | 9.1% |
+| John Tavares | fanduel | Over 1.5 | 1.760 | 62.0% | 9.1% |
+| William Nylander | betonlineag | Over 2.5 | 2.440 | 44.4% | 8.2% |
+| Ryan Leonard | betonlineag | Under 2.5 | 1.980 | 54.2% | 7.2% |
+| William Nylander | draftkings | Over 2.5 | 2.400 | 44.4% | 6.5% |
+| John Tavares | draftkings | Over 1.5 | 1.710 | 62.0% | 6.0% |
+| Ryan Leonard | draftkings | Under 2.5 | 1.950 | 54.2% | 5.6% |
 
 These are archived observations, not a statement that the price remains available.
