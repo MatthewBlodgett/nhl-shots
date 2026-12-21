@@ -818,7 +818,7 @@
     },
     "5de6d12180d75fba9029f84a5651b836:early": {
       "at": "2026-12-21T17:55:10.804244+00:00",
-      "status": "reserved"
+      "status": "saved"
     },
     "5ea535b759f889f989e5c6ed8f046bf7:early": {
       "at": "2026-10-10T15:52:39.968219+00:00",
@@ -895,6 +895,10 @@
     "6be85c97118cc429ba24770044f011cd:middle": {
       "at": "2026-11-27T23:44:46.778528+00:00",
       "status": "saved"
+    },
+    "6c5e8b60a463205d64e3a5db96319c13:early": {
+      "at": "2026-12-21T17:55:20.082041+00:00",
+      "status": "reserved"
     },
     "6c6bbf8c46c5896d1498ab1cdc5b8be9:middle": {
       "at": "2026-10-15T21:49:50.711134+00:00",
@@ -10691,8 +10695,8 @@
     }
   },
   "last_quota": {
-    "remaining": 394,
-    "used": 106
+    "remaining": 393,
+    "used": 107
   },
   "paper_alert_keys": [
     "[\"5b5466f836933f5fb3ed4b9f267cce75\",\"draftkings\",8482109,2.5,\"Under\",1.65,\"f52f4d8817de4bd411b1b9867b2f3e1fe5b9e87ddc024022de47bb87c3018902\"]",
@@ -19235,7 +19239,20 @@
     "[\"1aead05b4c098ea15084c4a9e2fd2ba0\",\"betonlineag\",8478458,1.5,\"Over\",1.85,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
     "[\"1aead05b4c098ea15084c4a9e2fd2ba0\",\"fanduel\",8475166,1.5,\"Over\",1.76,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
     "[\"1aead05b4c098ea15084c4a9e2fd2ba0\",\"fanduel\",8477939,2.5,\"Over\",2.46,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
-    "[\"1aead05b4c098ea15084c4a9e2fd2ba0\",\"fanduel\",8478178,2.5,\"Over\",2.16,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]"
+    "[\"1aead05b4c098ea15084c4a9e2fd2ba0\",\"fanduel\",8478178,2.5,\"Over\",2.16,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"draftkings\",8482113,1.5,\"Over\",1.62,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"draftkings\",8473419,1.5,\"Over\",1.74,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"betonlineag\",8482077,1.5,\"Over\",1.55,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"betonlineag\",8482113,1.5,\"Over\",1.68,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"betonlineag\",8473419,1.5,\"Over\",1.77,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"betmgm\",8482113,1.5,\"Over\",1.71,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"betmgm\",8473419,1.5,\"Over\",1.77,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"betmgm\",8482077,1.5,\"Over\",1.53,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"betmgm\",8482089,1.5,\"Under\",1.87,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"fanduel\",8482077,2.5,\"Over\",2.46,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"bovada\",8482077,1.5,\"Over\",1.54,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"bovada\",8482089,1.5,\"Under\",1.87,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"5de6d12180d75fba9029f84a5651b836\",\"bovada\",8477935,2.5,\"Over\",2.4,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]"
   ],
   "planned_omissions": {
     "0560a52a2b43f4c42160cde3fcf278ab:early": {
