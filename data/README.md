@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-21T07:55:44.166859+00:00
+Updated: 2026-12-21T17:55:10.628021+00:00
 
-Today's archive: **1 snapshots / 78 quotes**.
+Today's archive: **5 snapshots / 580 quotes**.
 
-Quotes with usable model history: 68. Blocked by history or team-change rules: 10.
+Quotes with usable model history: 520. Blocked by history or team-change rules: 60.
 
-API billing-cycle usage: 106 credits; 394 remaining.
+API billing-cycle usage: 110 credits; 390 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,20 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
+| Liam Ohgren | draftkings | Under 1.5 | 2.400 | 54.4% | 30.7% |
+| Liam Ohgren | bovada | Under 1.5 | 2.350 | 54.4% | 27.9% |
+| Liam Ohgren | betonlineag | Under 1.5 | 2.330 | 54.4% | 26.8% |
+| Liam Ohgren | betmgm | Under 1.5 | 2.300 | 54.4% | 25.2% |
+| Darren Raddysh | fanduel | Over 2.5 | 2.220 | 54.9% | 21.9% |
+| Dylan Holloway | fanduel | Over 2.5 | 2.460 | 49.2% | 21.0% |
 | Darren Raddysh | betonlineag | Over 2.5 | 2.170 | 54.9% | 19.1% |
-| Darren Raddysh | fanduel | Over 2.5 | 2.160 | 54.9% | 18.6% |
+| Brad Marchand | betonlineag | Over 1.5 | 1.770 | 66.8% | 18.3% |
+| Brad Marchand | betmgm | Over 1.5 | 1.770 | 66.8% | 18.3% |
 | Darren Raddysh | draftkings | Over 2.5 | 2.150 | 54.9% | 18.0% |
-| Jack Roslovic | betonlineag | Over 1.5 | 1.850 | 63.4% | 17.3% |
-| Pierre-Luc Dubois | betonlineag | Under 1.5 | 1.980 | 57.8% | 14.4% |
-| Jack Roslovic | draftkings | Over 1.5 | 1.800 | 63.4% | 14.1% |
-| Pierre-Luc Dubois | draftkings | Under 1.5 | 1.910 | 57.8% | 10.3% |
-| William Nylander | fanduel | Over 2.5 | 2.460 | 44.4% | 9.1% |
-| John Tavares | betonlineag | Over 1.5 | 1.760 | 62.0% | 9.1% |
-| John Tavares | fanduel | Over 1.5 | 1.760 | 62.0% | 9.1% |
-| William Nylander | betonlineag | Over 2.5 | 2.440 | 44.4% | 8.2% |
-| Ryan Leonard | betonlineag | Under 2.5 | 1.980 | 54.2% | 7.2% |
-| William Nylander | draftkings | Over 2.5 | 2.400 | 44.4% | 6.5% |
-| John Tavares | draftkings | Over 1.5 | 1.710 | 62.0% | 6.0% |
-| Ryan Leonard | draftkings | Under 2.5 | 1.950 | 54.2% | 5.6% |
+| Darren Raddysh | bovada | Over 2.5 | 2.150 | 54.9% | 18.0% |
+| Brad Marchand | draftkings | Over 1.5 | 1.740 | 66.8% | 16.3% |
+| Jack Roslovic | bovada | Over 1.5 | 1.830 | 63.4% | 16.0% |
+| Matvei Michkov | bovada | Under 1.5 | 2.200 | 51.7% | 13.8% |
+| Dylan Holloway | betonlineag | Over 1.5 | 1.550 | 72.9% | 13.0% |
+| Matvei Michkov | fanduel | Under 1.5 | 2.180 | 51.7% | 12.8% |
+| Logan Cooley | bovada | Under 2.5 | 1.590 | 70.8% | 12.5% |
+| Dylan Holloway | bovada | Over 1.5 | 1.540 | 72.9% | 12.2% |
+| Jack Roslovic | draftkings | Over 1.5 | 1.770 | 63.4% | 12.2% |
+| Logan Cooley | betonlineag | Under 2.5 | 1.580 | 70.8% | 11.8% |
 
 These are archived observations, not a statement that the price remains available.
