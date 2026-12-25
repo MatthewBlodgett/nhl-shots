@@ -1,20 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-25T09:00:11.500716+00:00",
-  "last_success_at": "2026-12-25T09:00:11.500716+00:00",
+  "last_attempt_at": "2026-12-25T16:35:35.886088+00:00",
+  "last_success_at": "2026-12-25T16:35:35.886088+00:00",
   "consecutive_failures": 0,
   "quota": {
     "used": 120,
     "remaining": 380
   },
   "recent_runs": [
-    {
-      "at": "2026-10-25T17:52:44.224203+00:00",
-      "success": true,
-      "requests": 1,
-      "snapshots": 1,
-      "errors": []
-    },
     {
       "at": "2026-10-25T20:51:44.248739+00:00",
       "success": true,
@@ -1403,6 +1396,13 @@
     },
     {
       "at": "2026-12-25T09:00:11.500716+00:00",
+      "success": true,
+      "requests": 0,
+      "snapshots": 0,
+      "errors": []
+    },
+    {
+      "at": "2026-12-25T16:35:35.886088+00:00",
       "success": true,
       "requests": 0,
       "snapshots": 0,
