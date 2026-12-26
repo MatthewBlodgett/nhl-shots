@@ -1,20 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-26T08:39:12.830783+00:00",
-  "last_success_at": "2026-12-26T08:39:12.830783+00:00",
+  "last_attempt_at": "2026-12-26T15:19:20.161483+00:00",
+  "last_success_at": "2026-12-26T15:19:20.161483+00:00",
   "consecutive_failures": 0,
   "quota": {
-    "used": 120,
-    "remaining": 380
+    "used": 124,
+    "remaining": 376
   },
   "recent_runs": [
-    {
-      "at": "2026-10-26T07:48:24.358008+00:00",
-      "success": true,
-      "requests": 0,
-      "snapshots": 0,
-      "errors": []
-    },
     {
       "at": "2026-10-26T15:12:51.311311+00:00",
       "success": true,
@@ -1407,12 +1400,19 @@
       "requests": 0,
       "snapshots": 0,
       "errors": []
+    },
+    {
+      "at": "2026-12-26T15:19:20.161483+00:00",
+      "success": true,
+      "requests": 4,
+      "snapshots": 4,
+      "errors": []
     }
   ],
   "recent_blocked_quote_counts": {
-    "eligible": 8578,
-    "insufficient_prior_season_history": 674,
-    "player_unmatched_or_ambiguous": 92,
+    "eligible": 9036,
+    "insufficient_prior_season_history": 712,
+    "player_unmatched_or_ambiguous": 94,
     "team_change_review_required": 2,
     "outside_studied_lines": 16
   },
@@ -1421,7 +1421,7 @@
   "unsettled_games_more_than_6_hours_after_start": 5,
   "quota_paused": false,
   "discovered_games_last_14_days": 97,
-  "selected_games_without_snapshots": 10,
+  "selected_games_without_snapshots": 6,
   "sampling_policies": {
     "2026-10-03": "hash_five_v2",
     "2026-10-04": "hash_five_v2",
