@@ -228,6 +228,10 @@
       "at": "2026-12-27T16:39:25.798883+00:00",
       "status": "saved"
     },
+    "183d00f3b95fd677662f3e82848834a2:middle": {
+      "at": "2026-12-27T21:03:09.546856+00:00",
+      "status": "reserved"
+    },
     "18d63193c9a696acd715bc27d9fb65f6:early": {
       "at": "2026-11-10T17:51:12.550553+00:00",
       "status": "saved"
@@ -2210,7 +2214,7 @@
     },
     "fd30e84081191d7299710432b3f7ca7b:middle": {
       "at": "2026-12-27T21:03:01.826241+00:00",
-      "status": "reserved"
+      "status": "saved"
     },
     "fe4c6dbd3b40768336356b2a02966544:early": {
       "at": "2026-11-12T17:06:06.034053+00:00",
@@ -11241,8 +11245,8 @@
     }
   },
   "last_quota": {
-    "remaining": 364,
-    "used": 136
+    "remaining": 363,
+    "used": 137
   },
   "paper_alert_keys": [
     "[\"5b5466f836933f5fb3ed4b9f267cce75\",\"draftkings\",8482109,2.5,\"Under\",1.65,\"f52f4d8817de4bd411b1b9867b2f3e1fe5b9e87ddc024022de47bb87c3018902\"]",
@@ -20252,7 +20256,10 @@
     "[\"bb2c0783274699f4f7bed41279165089\",\"betmgm\",8473994,1.5,\"Under\",2.1,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
     "[\"bb2c0783274699f4f7bed41279165089\",\"fanduel\",8482740,2.5,\"Under\",2.26,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
     "[\"bb2c0783274699f4f7bed41279165089\",\"fanduel\",8478449,1.5,\"Under\",2.5,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
-    "[\"bb2c0783274699f4f7bed41279165089\",\"bovada\",8481540,2.5,\"Over\",1.91,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]"
+    "[\"bb2c0783274699f4f7bed41279165089\",\"bovada\",8481540,2.5,\"Over\",1.91,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"fd30e84081191d7299710432b3f7ca7b\",\"draftkings\",8482092,1.5,\"Under\",2.05,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"fd30e84081191d7299710432b3f7ca7b\",\"betonlineag\",8482092,1.5,\"Under\",2.05,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]",
+    "[\"fd30e84081191d7299710432b3f7ca7b\",\"fanduel\",8481601,1.5,\"Under\",2.14,\"09e8fd06ccd0b4c780bbb76abffc2bc431f4710cb09be0bb5e47cdda2d8660c1\"]"
   ],
   "planned_omissions": {
     "0560a52a2b43f4c42160cde3fcf278ab:early": {
