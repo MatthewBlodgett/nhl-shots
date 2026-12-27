@@ -1680,6 +1680,10 @@
       "at": "2026-12-27T16:39:07.563041+00:00",
       "status": "saved"
     },
+    "bb2c0783274699f4f7bed41279165089:middle": {
+      "at": "2026-12-27T21:02:53.064430+00:00",
+      "status": "reserved"
+    },
     "bc22bdc8d7cca6b3695672a8ebf84456:early": {
       "at": "2026-11-04T16:19:57.175833+00:00",
       "status": "saved"
@@ -3653,7 +3657,7 @@
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-27T09:28:00.137486+00:00",
-      "last_seen_at": "2026-12-27T16:39:00.095241+00:00",
+      "last_seen_at": "2026-12-27T21:02:52.923162+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
@@ -3870,14 +3874,14 @@
     "1e8d56ec5f70293f01479836b0851ced": {
       "event": {
         "away_team": "Philadelphia Flyers",
-        "commence_time": "2026-12-27T20:10:00Z",
+        "commence_time": "2026-12-27T20:10:31Z",
         "home_team": "Chicago Blackhawks",
         "id": "1e8d56ec5f70293f01479836b0851ced",
         "sport_key": "icehockey_nhl",
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-27T09:28:00.137486+00:00",
-      "last_seen_at": "2026-12-27T16:39:00.095241+00:00",
+      "last_seen_at": "2026-12-27T21:02:52.923162+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
@@ -4605,7 +4609,7 @@
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-27T09:28:00.137486+00:00",
-      "last_seen_at": "2026-12-27T16:39:00.095241+00:00",
+      "last_seen_at": "2026-12-27T21:02:52.923162+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
@@ -4675,7 +4679,7 @@
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-27T09:28:00.137486+00:00",
-      "last_seen_at": "2026-12-27T16:39:00.095241+00:00",
+      "last_seen_at": "2026-12-27T21:02:52.923162+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": false
     },
@@ -7783,7 +7787,7 @@
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-27T09:28:00.137486+00:00",
-      "last_seen_at": "2026-12-27T16:39:00.095241+00:00",
+      "last_seen_at": "2026-12-27T21:02:52.923162+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": false
     },
@@ -9141,7 +9145,7 @@
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-27T09:28:00.137486+00:00",
-      "last_seen_at": "2026-12-27T16:39:00.095241+00:00",
+      "last_seen_at": "2026-12-27T21:02:52.923162+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
@@ -11143,7 +11147,7 @@
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-27T09:28:00.137486+00:00",
-      "last_seen_at": "2026-12-27T16:39:00.095241+00:00",
+      "last_seen_at": "2026-12-27T21:02:52.923162+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
