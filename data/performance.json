@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T23:07:39.317921+00:00",
+  "generated_at": "2026-12-27T02:34:57.160298+00:00",
   "policy": {
     "schema_version": 1,
     "stage": "middle",
@@ -10,14 +10,14 @@
     "confidence_interval": "1000 game-cluster resamples; minimum 20 settled games",
     "settlement": "official full-game SOG; unverified sportsbook participation and void rules"
   },
-  "snapshot_count": 544,
-  "quote_count": 71269,
+  "snapshot_count": 545,
+  "quote_count": 71417,
   "blocked_quote_counts": {
     "insufficient_current_season_history": 610,
     "team_change_review_required": 1534,
-    "eligible": 62780,
+    "eligible": 62904,
     "nhl_game_unmatched": 1324,
-    "insufficient_prior_season_history": 4227,
+    "insufficient_prior_season_history": 4251,
     "player_unmatched_or_ambiguous": 622,
     "outside_studied_lines": 154,
     "stale_or_future_quote": 18
@@ -119,8 +119,8 @@
       "incomplete_games_excluded_from_drawdown": 14,
       "sportsbook_supported_decisions": 0,
       "sportsbook_unresolved_decisions": 1188,
-      "price_movement_pairs": 128,
-      "mean_late_implied_probability_change": 0.002823880113752028,
+      "price_movement_pairs": 137,
+      "mean_late_implied_probability_change": 0.0026064917193789026,
       "matched_brier_difference_interval": {
         "games": 163,
         "lower": 0.001523760318755121,
@@ -20376,8 +20376,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 2.45,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "fanduel",
@@ -20403,8 +20403,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 1.69,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "betmgm",
@@ -20430,8 +20430,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 2.35,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "bovada",
@@ -20457,8 +20457,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 2.05,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "betonlineag",
@@ -20484,8 +20484,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 2.15,
+      "late_implied_probability_change": -0.004367289005349939
     },
     {
       "book": "bovada",
@@ -20511,8 +20511,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 1.67,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "draftkings",
@@ -20538,8 +20538,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 1.91,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "betmgm",
@@ -20565,8 +20565,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 1.54,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "draftkings",
@@ -20592,8 +20592,8 @@
       "collected_at": "2026-12-26T23:06:45.599216+00:00",
       "actual_shots": null,
       "result": "pending_or_unresolved",
-      "late_decimal_odds": null,
-      "late_implied_probability_change": null
+      "late_decimal_odds": 2.25,
+      "late_implied_probability_change": 0.0
     },
     {
       "book": "betmgm",
