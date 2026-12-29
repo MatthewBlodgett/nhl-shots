@@ -1,6 +1,6 @@
 # NHL odds research recorder
 
-Updated: 2026-12-28T19:00:36.583941+00:00
+Updated: 2026-12-29T02:24:24.382757+00:00
 
 Today's archive: **4 snapshots / 556 quotes**.
 
