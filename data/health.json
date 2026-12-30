@@ -1,20 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-30T03:45:04.010073+00:00",
-  "last_success_at": "2026-12-30T03:45:04.010073+00:00",
+  "last_attempt_at": "2026-12-30T11:53:14.221825+00:00",
+  "last_success_at": "2026-12-30T11:53:14.221825+00:00",
   "consecutive_failures": 0,
   "quota": {
-    "used": 152,
-    "remaining": 348
+    "used": 153,
+    "remaining": 347
   },
   "recent_runs": [
-    {
-      "at": "2026-10-29T15:34:58.579446+00:00",
-      "success": true,
-      "requests": 4,
-      "snapshots": 4,
-      "errors": []
-    },
     {
       "at": "2026-10-29T20:38:09.195090+00:00",
       "success": true,
@@ -1407,21 +1400,28 @@
       "requests": 0,
       "snapshots": 0,
       "errors": []
+    },
+    {
+      "at": "2026-12-30T11:53:14.221825+00:00",
+      "success": true,
+      "requests": 1,
+      "snapshots": 1,
+      "errors": []
     }
   ],
   "recent_blocked_quote_counts": {
-    "eligible": 10840,
-    "insufficient_prior_season_history": 842,
+    "eligible": 10914,
+    "insufficient_prior_season_history": 856,
     "player_unmatched_or_ambiguous": 88,
     "outside_studied_lines": 32,
     "team_change_review_required": 2
   },
-  "observed_games_last_14_days": 54,
+  "observed_games_last_14_days": 59,
   "missing_elapsed_windows_on_observed_games": 62,
   "unsettled_games_more_than_6_hours_after_start": 1,
   "quota_paused": false,
-  "discovered_games_last_14_days": 90,
-  "selected_games_without_snapshots": 1,
+  "discovered_games_last_14_days": 95,
+  "selected_games_without_snapshots": 5,
   "sampling_policies": {
     "2026-10-03": "hash_five_v2",
     "2026-10-04": "hash_five_v2",
@@ -1505,9 +1505,10 @@
     "2026-12-26": "hash_five_v2",
     "2026-12-27": "hash_five_v2",
     "2026-12-28": "hash_five_v2",
-    "2026-12-29": "hash_five_v2"
+    "2026-12-29": "hash_five_v2",
+    "2026-12-30": "hash_five_v2"
   },
-  "planned_omitted_windows": 52,
+  "planned_omitted_windows": 53,
   "limitations": [
     "No external notifications. A failed GitHub runner cannot update this file.",
     "Discovery coverage starts with census deployment; games never discovered remain unknown."
