@@ -1,6 +1,6 @@
 # Prospective paper performance
 
-Updated: 2026-12-29T23:39:31.152647+00:00
+Updated: 2026-12-30T03:45:00.028006+00:00
 
 Fixed policy: middle window; at most one paper decision per player and game. Results are split by model version.
 
