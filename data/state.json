@@ -458,7 +458,7 @@
     },
     "302ea8c3354a7e856039f838aeeeaaf9:early": {
       "at": "2026-12-31T07:26:33.957321+00:00",
-      "status": "reserved"
+      "status": "saved"
     },
     "30482712c8704ae61ad9ea6b033efccf:early": {
       "at": "2026-10-15T14:26:56.641306+00:00",
@@ -11807,8 +11807,8 @@
     }
   },
   "last_quota": {
-    "remaining": 339,
-    "used": 161
+    "remaining": 338,
+    "used": 162
   },
   "paper_alert_keys": [
     "[\"5b5466f836933f5fb3ed4b9f267cce75\",\"draftkings\",8482109,2.5,\"Under\",1.65,\"f52f4d8817de4bd411b1b9867b2f3e1fe5b9e87ddc024022de47bb87c3018902\"]",

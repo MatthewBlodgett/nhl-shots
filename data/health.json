@@ -1,20 +1,13 @@
 {
   "schema_version": 1,
-  "last_attempt_at": "2026-12-31T00:41:21.414175+00:00",
-  "last_success_at": "2026-12-31T00:41:21.414175+00:00",
+  "last_attempt_at": "2026-12-31T07:26:42.509146+00:00",
+  "last_success_at": "2026-12-31T07:26:42.509146+00:00",
   "consecutive_failures": 0,
   "quota": {
-    "used": 160,
-    "remaining": 340
+    "used": 162,
+    "remaining": 338
   },
   "recent_runs": [
-    {
-      "at": "2026-10-30T06:29:29.502987+00:00",
-      "success": true,
-      "requests": 0,
-      "snapshots": 0,
-      "errors": []
-    },
     {
       "at": "2026-10-30T13:37:24.799720+00:00",
       "success": true,
@@ -1407,21 +1400,28 @@
       "requests": 3,
       "snapshots": 3,
       "errors": []
+    },
+    {
+      "at": "2026-12-31T07:26:42.509146+00:00",
+      "success": true,
+      "requests": 2,
+      "snapshots": 2,
+      "errors": []
     }
   ],
   "recent_blocked_quote_counts": {
-    "eligible": 11364,
-    "insufficient_prior_season_history": 864,
-    "player_unmatched_or_ambiguous": 82,
-    "team_change_review_required": 2,
-    "outside_studied_lines": 24
+    "eligible": 11052,
+    "insufficient_prior_season_history": 800,
+    "player_unmatched_or_ambiguous": 70,
+    "outside_studied_lines": 16,
+    "team_change_review_required": 2
   },
-  "observed_games_last_14_days": 58,
-  "missing_elapsed_windows_on_observed_games": 67,
+  "observed_games_last_14_days": 60,
+  "missing_elapsed_windows_on_observed_games": 63,
   "unsettled_games_more_than_6_hours_after_start": 1,
   "quota_paused": false,
-  "discovered_games_last_14_days": 94,
-  "selected_games_without_snapshots": 1,
+  "discovered_games_last_14_days": 99,
+  "selected_games_without_snapshots": 4,
   "sampling_policies": {
     "2026-10-03": "hash_five_v2",
     "2026-10-04": "hash_five_v2",
@@ -1506,9 +1506,10 @@
     "2026-12-27": "hash_five_v2",
     "2026-12-28": "hash_five_v2",
     "2026-12-29": "hash_five_v2",
-    "2026-12-30": "hash_five_v2"
+    "2026-12-30": "hash_five_v2",
+    "2026-12-31": "hash_five_v2"
   },
-  "planned_omitted_windows": 53,
+  "planned_omitted_windows": 54,
   "limitations": [
     "No external notifications. A failed GitHub runner cannot update this file.",
     "Discovery coverage starts with census deployment; games never discovered remain unknown."
