@@ -456,6 +456,10 @@
       "at": "2026-12-18T23:55:16.045454+00:00",
       "status": "saved"
     },
+    "302ea8c3354a7e856039f838aeeeaaf9:early": {
+      "at": "2026-12-31T07:26:33.957321+00:00",
+      "status": "reserved"
+    },
     "30482712c8704ae61ad9ea6b033efccf:early": {
       "at": "2026-10-15T14:26:56.641306+00:00",
       "status": "saved"
@@ -982,7 +986,7 @@
     },
     "66a76c7f11627c9a53b23b6e705da200:early": {
       "at": "2026-12-31T07:26:27.464808+00:00",
-      "status": "reserved"
+      "status": "saved"
     },
     "6ae369b96d70482d384c0894ff450c5c:early": {
       "at": "2026-11-17T20:56:02.293213+00:00",
@@ -11803,8 +11807,8 @@
     }
   },
   "last_quota": {
-    "remaining": 340,
-    "used": 160
+    "remaining": 339,
+    "used": 161
   },
   "paper_alert_keys": [
     "[\"5b5466f836933f5fb3ed4b9f267cce75\",\"draftkings\",8482109,2.5,\"Under\",1.65,\"f52f4d8817de4bd411b1b9867b2f3e1fe5b9e87ddc024022de47bb87c3018902\"]",
