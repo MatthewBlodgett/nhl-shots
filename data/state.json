@@ -8790,14 +8790,14 @@
     "a2c4b2d6dca9176a28784f7708b9082d": {
       "event": {
         "away_team": "New York Rangers",
-        "commence_time": "2027-01-01T02:10:00Z",
+        "commence_time": "2027-01-01T02:08:44Z",
         "home_team": "Dallas Stars",
         "id": "a2c4b2d6dca9176a28784f7708b9082d",
         "sport_key": "icehockey_nhl",
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-31T07:26:27.241538+00:00",
-      "last_seen_at": "2026-12-31T21:52:19.453237+00:00",
+      "last_seen_at": "2027-01-01T02:44:15.638546+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
@@ -9784,14 +9784,14 @@
     "beeb3b029b1b138857f81fde05503439": {
       "event": {
         "away_team": "Winnipeg Jets",
-        "commence_time": "2027-01-01T01:10:00Z",
+        "commence_time": "2027-01-01T01:09:20Z",
         "home_team": "Calgary Flames",
         "id": "beeb3b029b1b138857f81fde05503439",
         "sport_key": "icehockey_nhl",
         "sport_title": "NHL"
       },
       "first_seen_at": "2026-12-31T07:26:27.241538+00:00",
-      "last_seen_at": "2026-12-31T21:52:19.453237+00:00",
+      "last_seen_at": "2027-01-01T02:44:15.638546+00:00",
       "sampling_policy": "hash_five_v2",
       "selected": true
     },
@@ -11827,8 +11827,8 @@
     }
   },
   "last_quota": {
-    "remaining": 333,
-    "used": 167
+    "remaining": 500,
+    "used": 0
   },
   "paper_alert_keys": [
     "[\"5b5466f836933f5fb3ed4b9f267cce75\",\"draftkings\",8482109,2.5,\"Under\",1.65,\"f52f4d8817de4bd411b1b9867b2f3e1fe5b9e87ddc024022de47bb87c3018902\"]",

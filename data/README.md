@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2026-12-31T21:52:19.453237+00:00
+Updated: 2027-01-01T02:44:15.638546+00:00
 
 Today's archive: **7 snapshots / 720 quotes**.
 
 Quotes with usable model history: 664. Blocked by history or team-change rules: 48.
 
-API billing-cycle usage: 167 credits; 333 remaining.
+API billing-cycle usage: 0 credits; 500 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
