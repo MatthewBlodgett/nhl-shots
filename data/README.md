@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2027-01-01T02:44:15.638546+00:00
+Updated: 2027-01-01T11:04:17.620495+00:00
 
-Today's archive: **7 snapshots / 720 quotes**.
+Today's archive: **3 snapshots / 326 quotes**.
 
-Quotes with usable model history: 664. Blocked by history or team-change rules: 48.
+Quotes with usable model history: 272. Blocked by history or team-change rules: 50.
 
-API billing-cycle usage: 0 credits; 500 remaining.
+API billing-cycle usage: 3 credits; 497 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
-| Simon Nemec | betmgm | Under 1.5 | 2.200 | 56.7% | 24.8% |
-| Gage Goncalves | betmgm | Under 1.5 | 1.910 | 65.1% | 24.3% |
-| Gage Goncalves | draftkings | Under 1.5 | 1.870 | 65.1% | 21.7% |
-| Gage Goncalves | betonlineag | Under 1.5 | 1.870 | 65.1% | 21.7% |
-| Gage Goncalves | bovada | Under 1.5 | 1.870 | 65.1% | 21.7% |
-| Simon Nemec | betonlineag | Under 1.5 | 2.120 | 56.7% | 20.3% |
-| Simon Nemec | fanduel | Under 1.5 | 2.120 | 56.7% | 20.3% |
-| Dylan Holloway | betmgm | Over 1.5 | 1.610 | 74.1% | 19.3% |
-| Simon Nemec | draftkings | Under 1.5 | 2.100 | 56.7% | 19.2% |
-| Simon Nemec | bovada | Under 1.5 | 2.100 | 56.7% | 19.2% |
-| Dylan Holloway | bovada | Over 1.5 | 1.590 | 74.1% | 17.8% |
-| Morgan Barron | bovada | Under 1.5 | 2.300 | 50.9% | 17.0% |
-| Brayden Point | bovada | Under 2.5 | 1.770 | 66.0% | 16.9% |
-| Anthony Cirelli | betmgm | Under 1.5 | 2.050 | 56.8% | 16.4% |
-| Dylan Holloway | draftkings | Over 1.5 | 1.570 | 74.1% | 16.3% |
-| Dylan Holloway | betonlineag | Over 1.5 | 1.570 | 74.1% | 16.3% |
-| Oliver Kapanen | draftkings | Under 1.5 | 1.800 | 64.0% | 15.2% |
-| Brayden Point | draftkings | Under 2.5 | 1.740 | 66.0% | 14.9% |
-| Dylan Holloway | fanduel | Over 1.5 | 1.550 | 74.1% | 14.8% |
-| Matvei Gridin | draftkings | Under 2.5 | 1.670 | 68.5% | 14.5% |
+| Timo Meier | draftkings | Over 2.5 | 1.910 | 62.6% | 19.5% |
+| Timo Meier | betonlineag | Over 2.5 | 1.890 | 62.6% | 18.3% |
+| Sam Rinzel | betmgm | Under 1.5 | 2.400 | 48.8% | 17.1% |
+| Timo Meier | betmgm | Over 2.5 | 1.870 | 62.6% | 17.0% |
+| Matvei Michkov | betmgm | Under 1.5 | 2.250 | 51.9% | 16.8% |
+| Pavel Zacha | betmgm | Under 1.5 | 2.250 | 51.2% | 15.2% |
+| Timo Meier | fanduel | Over 2.5 | 1.830 | 62.6% | 14.5% |
+| Adam Gaudette | betmgm | Under 1.5 | 1.610 | 70.8% | 14.0% |
+| Ryan Donato | betonlineag | Under 1.5 | 1.830 | 61.9% | 13.3% |
+| Ryan Donato | betmgm | Under 1.5 | 1.830 | 61.9% | 13.3% |
+| Sam Rinzel | betonlineag | Under 1.5 | 2.310 | 48.8% | 12.7% |
+| Stefan Noesen | betmgm | Under 1.5 | 1.620 | 69.5% | 12.6% |
+| Sam Rinzel | draftkings | Under 1.5 | 2.300 | 48.8% | 12.2% |
+| Denver Barkey | betmgm | Under 1.5 | 1.610 | 69.4% | 11.7% |
+| Sam Rinzel | fanduel | Under 1.5 | 2.280 | 48.8% | 11.2% |
+| Jacob Trouba | betmgm | Over 1.5 | 2.150 | 51.5% | 10.6% |
+| Kiefer Sherwood | betmgm | Over 1.5 | 1.870 | 59.0% | 10.4% |
+| Jackson LaCombe | betmgm | Under 1.5 | 1.570 | 70.1% | 10.0% |
+| Ryan Donato | draftkings | Under 1.5 | 1.770 | 61.9% | 9.5% |
+| Morgan Geekie | betmgm | Under 2.5 | 1.620 | 67.3% | 9.0% |
 
 These are archived observations, not a statement that the price remains available.
