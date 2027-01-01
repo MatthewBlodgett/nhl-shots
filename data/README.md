@@ -1,12 +1,12 @@
 # NHL odds research recorder
 
-Updated: 2027-01-01T11:04:17.620495+00:00
+Updated: 2027-01-01T18:52:20.865020+00:00
 
-Today's archive: **3 snapshots / 326 quotes**.
+Today's archive: **8 snapshots / 1086 quotes**.
 
-Quotes with usable model history: 272. Blocked by history or team-change rules: 50.
+Quotes with usable model history: 936. Blocked by history or team-change rules: 140.
 
-API billing-cycle usage: 3 credits; 497 remaining.
+API billing-cycle usage: 8 credits; 492 remaining.
 
 Five selected games per Chicago calendar day; three collection windows; 450-credit cap.
 
@@ -20,25 +20,25 @@ Snapshots are in snapshots/YYYY-MM-DD/*.json.gz; official outcomes are in settle
 
 | Player | Book | Side / line | Decimal price | Model probability | Estimated return |
 | --- | --- | --- | ---: | ---: | ---: |
+| Noah Cates | betonlineag | Under 1.5 | 1.910 | 62.8% | 20.0% |
 | Timo Meier | draftkings | Over 2.5 | 1.910 | 62.6% | 19.5% |
-| Timo Meier | betonlineag | Over 2.5 | 1.890 | 62.6% | 18.3% |
+| Timo Meier | bovada | Over 2.5 | 1.910 | 62.6% | 19.5% |
+| Noah Cates | draftkings | Under 1.5 | 1.870 | 62.8% | 17.5% |
+| Noah Cates | bovada | Under 1.5 | 1.870 | 62.8% | 17.5% |
+| Maxim Shabanov | draftkings | Under 1.5 | 2.000 | 58.6% | 17.1% |
+| Maxim Shabanov | bovada | Under 1.5 | 2.000 | 58.6% | 17.1% |
 | Sam Rinzel | betmgm | Under 1.5 | 2.400 | 48.8% | 17.1% |
+| Timo Meier | betonlineag | Over 2.5 | 1.870 | 62.6% | 17.0% |
 | Timo Meier | betmgm | Over 2.5 | 1.870 | 62.6% | 17.0% |
+| Brad Marchand | betmgm | Over 1.5 | 1.740 | 67.1% | 16.8% |
 | Matvei Michkov | betmgm | Under 1.5 | 2.250 | 51.9% | 16.8% |
-| Pavel Zacha | betmgm | Under 1.5 | 2.250 | 51.2% | 15.2% |
+| Matvei Michkov | draftkings | Under 1.5 | 2.250 | 51.9% | 16.8% |
+| Matvei Michkov | bovada | Under 1.5 | 2.250 | 51.9% | 16.8% |
+| Matvei Michkov | betonlineag | Under 1.5 | 2.230 | 51.9% | 15.7% |
+| Brad Marchand | betonlineag | Over 1.5 | 1.720 | 67.1% | 15.5% |
+| Brad Marchand | draftkings | Over 1.5 | 1.710 | 67.1% | 14.8% |
+| Sam Rinzel | bovada | Under 1.5 | 2.350 | 48.8% | 14.6% |
 | Timo Meier | fanduel | Over 2.5 | 1.830 | 62.6% | 14.5% |
 | Adam Gaudette | betmgm | Under 1.5 | 1.610 | 70.8% | 14.0% |
-| Ryan Donato | betonlineag | Under 1.5 | 1.830 | 61.9% | 13.3% |
-| Ryan Donato | betmgm | Under 1.5 | 1.830 | 61.9% | 13.3% |
-| Sam Rinzel | betonlineag | Under 1.5 | 2.310 | 48.8% | 12.7% |
-| Stefan Noesen | betmgm | Under 1.5 | 1.620 | 69.5% | 12.6% |
-| Sam Rinzel | draftkings | Under 1.5 | 2.300 | 48.8% | 12.2% |
-| Denver Barkey | betmgm | Under 1.5 | 1.610 | 69.4% | 11.7% |
-| Sam Rinzel | fanduel | Under 1.5 | 2.280 | 48.8% | 11.2% |
-| Jacob Trouba | betmgm | Over 1.5 | 2.150 | 51.5% | 10.6% |
-| Kiefer Sherwood | betmgm | Over 1.5 | 1.870 | 59.0% | 10.4% |
-| Jackson LaCombe | betmgm | Under 1.5 | 1.570 | 70.1% | 10.0% |
-| Ryan Donato | draftkings | Under 1.5 | 1.770 | 61.9% | 9.5% |
-| Morgan Geekie | betmgm | Under 2.5 | 1.620 | 67.3% | 9.0% |
 
 These are archived observations, not a statement that the price remains available.
